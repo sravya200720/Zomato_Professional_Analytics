@@ -1,0 +1,1201 @@
+restaurant_id,name,location,cuisines,rate,votes,online_order,book_table,approx_cost,rest_type
+1,Urban Tadka 1,BTM,Continental,3.1,576,Yes,Yes,600,Fine Dining
+2,Spice Garden 2,BTM,South Indian,3.0,2074,Yes,Yes,800,Fine Dining
+3,Royal Biryani 3,Electronic City,Cafe,3.2,31,Yes,No,400,Quick Bites
+4,Food Junction 4,Jayanagar,Biryani,2.8,1561,Yes,No,1000,Quick Bites
+5,Taste Hub 5,HSR Layout,North Indian,4.3,2201,Yes,No,200,Quick Bites
+6,Taste Hub 6,Whitefield,Cafe,3.0,289,Yes,Yes,1000,Quick Bites
+7,Urban Tadka 7,Jayanagar,South Indian,3.5,1862,No,Yes,400,Quick Bites
+8,Royal Biryani 8,HSR Layout,South Indian,4.0,705,Yes,Yes,500,Fine Dining
+9,Cafe Delight 9,JP Nagar,Italian,4.2,234,Yes,Yes,1000,Quick Bites
+10,Green Bowl 10,HSR Layout,South Indian,3.0,2328,No,Yes,800,Fine Dining
+11,Green Bowl 11,Electronic City,Chinese,3.2,1015,No,No,600,Fine Dining
+12,The Food Studio 12,Jayanagar,Chinese,3.8,377,Yes,Yes,300,Cafe
+13,Green Bowl 13,MG Road,South Indian,3.5,2445,No,No,600,Casual Dining
+14,Urban Tadka 14,JP Nagar,Continental,4.4,1398,Yes,No,500,Cafe
+15,Pizza House 15,BTM,Continental,4.9,736,Yes,No,1000,Cafe
+16,Food Junction 16,Whitefield,Chinese,3.8,2177,Yes,No,500,Casual Dining
+17,Urban Tadka 17,Whitefield,Continental,3.1,991,Yes,Yes,800,Fine Dining
+18,Urban Tadka 18,JP Nagar,Chinese,2.8,1951,Yes,No,600,Fine Dining
+19,Royal Biryani 19,JP Nagar,Italian,4.3,1639,No,No,600,Fine Dining
+20,Urban Tadka 20,Jayanagar,Italian,2.7,91,Yes,Yes,200,Casual Dining
+21,Spice Garden 21,Jayanagar,South Indian,4.8,1358,Yes,Yes,400,Fine Dining
+22,Royal Biryani 22,JP Nagar,Chinese,4.3,2343,No,Yes,1000,Fine Dining
+23,Green Bowl 23,Jayanagar,South Indian,2.7,1770,No,No,500,Fine Dining
+24,Spice Garden 24,Koramangala,North Indian,3.5,1394,Yes,Yes,300,Cafe
+25,Dragon Kitchen 25,Electronic City,Chinese,3.6,1145,No,Yes,1000,Casual Dining
+26,Pizza House 26,JP Nagar,South Indian,2.6,2219,Yes,Yes,1000,Cafe
+27,Food Junction 27,Marathahalli,Desserts,3.7,1647,Yes,Yes,500,Casual Dining
+28,Green Bowl 28,HSR Layout,Desserts,3.2,2281,No,Yes,300,Quick Bites
+29,Royal Biryani 29,BTM,Cafe,4.3,254,No,Yes,200,Fine Dining
+30,Dragon Kitchen 30,JP Nagar,Chinese,2.6,2085,Yes,Yes,200,Casual Dining
+31,Royal Biryani 31,Marathahalli,South Indian,4.9,2338,Yes,Yes,600,Casual Dining
+32,Green Bowl 32,MG Road,Cafe,3.8,1073,Yes,No,300,Quick Bites
+33,Green Bowl 33,Indiranagar,Continental,3.6,302,Yes,No,600,Casual Dining
+34,Urban Tadka 34,JP Nagar,Italian,3.8,547,No,Yes,300,Quick Bites
+35,Cafe Delight 35,Indiranagar,Desserts,4.6,1244,Yes,No,800,Casual Dining
+36,Food Junction 36,HSR Layout,South Indian,4.7,2271,Yes,No,400,Cafe
+37,The Food Studio 37,Jayanagar,Continental,3.8,1033,Yes,Yes,800,Fine Dining
+38,Cafe Delight 38,BTM,North Indian,3.3,540,No,Yes,800,Fine Dining
+39,Dragon Kitchen 39,Marathahalli,Pizza,2.5,313,Yes,Yes,1000,Quick Bites
+40,Taste Hub 40,JP Nagar,Chinese,3.6,176,No,No,1000,Casual Dining
+41,The Food Studio 41,Jayanagar,Italian,4.2,1453,No,Yes,300,Cafe
+42,Food Junction 42,Marathahalli,North Indian,2.9,1365,No,Yes,400,Cafe
+43,Urban Tadka 43,Marathahalli,North Indian,4.6,916,Yes,No,400,Quick Bites
+44,Royal Biryani 44,Jayanagar,North Indian,4.2,1637,No,No,1000,Casual Dining
+45,Cafe Delight 45,Whitefield,Pizza,3.5,2201,No,Yes,200,Quick Bites
+46,Food Junction 46,MG Road,Continental,2.6,2448,No,No,800,Quick Bites
+47,Green Bowl 47,MG Road,Pizza,2.8,2366,Yes,No,200,Fine Dining
+48,Spice Garden 48,JP Nagar,Pizza,4.2,812,No,No,200,Quick Bites
+49,Taste Hub 49,Whitefield,South Indian,4.3,1235,No,No,400,Fine Dining
+50,Cafe Delight 50,JP Nagar,Chinese,3.0,1557,Yes,No,500,Casual Dining
+51,Cafe Delight 51,HSR Layout,Italian,3.6,2380,No,No,500,Fine Dining
+52,Royal Biryani 52,JP Nagar,Desserts,4.5,700,Yes,No,600,Quick Bites
+53,Urban Tadka 53,Jayanagar,Continental,3.1,820,Yes,Yes,200,Cafe
+54,Pizza House 54,MG Road,South Indian,3.6,2362,Yes,No,500,Fine Dining
+55,Royal Biryani 55,Indiranagar,North Indian,4.7,441,No,Yes,300,Fine Dining
+56,Spice Garden 56,JP Nagar,Italian,4.8,502,No,Yes,1000,Fine Dining
+57,Dragon Kitchen 57,JP Nagar,Cafe,3.3,1817,No,No,300,Fine Dining
+58,Pizza House 58,HSR Layout,Italian,4.6,1140,No,Yes,400,Fine Dining
+59,Urban Tadka 59,HSR Layout,Italian,3.2,1314,Yes,Yes,300,Cafe
+60,Green Bowl 60,Indiranagar,Italian,2.7,1674,No,No,500,Casual Dining
+61,Royal Biryani 61,Marathahalli,Fast Food,4.8,2397,Yes,No,500,Casual Dining
+62,The Food Studio 62,HSR Layout,Fast Food,4.6,1721,Yes,No,300,Quick Bites
+63,Green Bowl 63,Electronic City,North Indian,3.5,1661,Yes,No,300,Casual Dining
+64,Green Bowl 64,MG Road,Cafe,4.2,348,No,Yes,1000,Fine Dining
+65,Food Junction 65,BTM,Continental,3.4,871,No,No,400,Fine Dining
+66,Cafe Delight 66,Marathahalli,Continental,4.6,1931,Yes,Yes,400,Cafe
+67,Urban Tadka 67,BTM,North Indian,4.9,821,Yes,Yes,300,Cafe
+68,Pizza House 68,Koramangala,Cafe,4.9,1909,No,No,300,Casual Dining
+69,Food Junction 69,HSR Layout,South Indian,3.9,1282,No,No,800,Cafe
+70,Urban Tadka 70,MG Road,Italian,2.8,1240,Yes,Yes,400,Fine Dining
+71,The Food Studio 71,Koramangala,Pizza,4.1,56,No,No,200,Fine Dining
+72,The Food Studio 72,Electronic City,Chinese,3.6,2142,No,No,500,Fine Dining
+73,Taste Hub 73,HSR Layout,Biryani,4.6,359,No,No,300,Fine Dining
+74,Taste Hub 74,MG Road,Fast Food,3.3,2029,No,Yes,500,Cafe
+75,The Food Studio 75,HSR Layout,Biryani,3.2,2446,No,Yes,600,Cafe
+76,Urban Tadka 76,Jayanagar,Fast Food,3.7,989,No,No,500,Casual Dining
+77,Urban Tadka 77,HSR Layout,Italian,3.5,1001,No,No,500,Quick Bites
+78,Green Bowl 78,JP Nagar,Biryani,3.4,1863,No,No,400,Cafe
+79,Urban Tadka 79,Jayanagar,Biryani,2.8,2199,Yes,Yes,300,Fine Dining
+80,Cafe Delight 80,MG Road,Pizza,4.0,416,Yes,No,300,Quick Bites
+81,Food Junction 81,HSR Layout,North Indian,4.3,523,No,Yes,200,Quick Bites
+82,Food Junction 82,Electronic City,South Indian,4.7,2356,No,No,500,Fine Dining
+83,The Food Studio 83,Indiranagar,North Indian,3.1,1961,Yes,Yes,500,Fine Dining
+84,Urban Tadka 84,MG Road,North Indian,2.9,2310,No,Yes,300,Casual Dining
+85,Dragon Kitchen 85,Marathahalli,Cafe,4.0,929,No,No,500,Quick Bites
+86,Taste Hub 86,Marathahalli,Continental,3.9,251,Yes,Yes,800,Cafe
+87,Cafe Delight 87,Koramangala,Chinese,3.1,2265,Yes,Yes,200,Fine Dining
+88,Pizza House 88,MG Road,Desserts,3.2,953,No,No,800,Fine Dining
+89,Urban Tadka 89,Jayanagar,Continental,4.5,2420,Yes,No,200,Cafe
+90,Food Junction 90,HSR Layout,Chinese,2.7,684,No,No,500,Casual Dining
+91,Pizza House 91,HSR Layout,Fast Food,4.9,2054,No,No,200,Casual Dining
+92,Green Bowl 92,Whitefield,Cafe,3.1,379,Yes,Yes,1000,Quick Bites
+93,Taste Hub 93,BTM,Chinese,3.7,1816,No,Yes,600,Fine Dining
+94,Pizza House 94,Koramangala,Desserts,3.4,1370,No,Yes,1000,Cafe
+95,The Food Studio 95,Marathahalli,Desserts,3.2,1645,Yes,No,200,Quick Bites
+96,Cafe Delight 96,Whitefield,South Indian,4.9,1660,Yes,No,500,Casual Dining
+97,Royal Biryani 97,JP Nagar,Biryani,4.1,2046,No,Yes,300,Quick Bites
+98,Dragon Kitchen 98,Indiranagar,Continental,3.6,1990,Yes,Yes,800,Cafe
+99,Food Junction 99,HSR Layout,Pizza,2.5,1676,Yes,Yes,1000,Casual Dining
+100,Pizza House 100,Koramangala,Chinese,3.7,1200,No,No,1000,Fine Dining
+101,Pizza House 101,Jayanagar,Desserts,3.9,1576,Yes,Yes,1000,Casual Dining
+102,Cafe Delight 102,Marathahalli,Biryani,4.8,2084,No,Yes,400,Quick Bites
+103,Taste Hub 103,MG Road,Desserts,4.7,1834,No,No,400,Fine Dining
+104,Pizza House 104,Whitefield,Italian,5.0,983,No,Yes,1000,Fine Dining
+105,Spice Garden 105,Whitefield,Desserts,4.3,1566,No,Yes,500,Casual Dining
+106,Food Junction 106,JP Nagar,Cafe,3.3,416,No,Yes,600,Fine Dining
+107,Spice Garden 107,Indiranagar,Fast Food,4.7,637,Yes,No,1000,Quick Bites
+108,The Food Studio 108,MG Road,Fast Food,4.1,1350,No,No,800,Fine Dining
+109,Dragon Kitchen 109,BTM,Cafe,2.7,1182,Yes,Yes,500,Casual Dining
+110,Urban Tadka 110,Electronic City,Chinese,4.2,123,Yes,No,1000,Casual Dining
+111,Cafe Delight 111,Whitefield,Biryani,3.6,1005,No,Yes,300,Cafe
+112,Urban Tadka 112,MG Road,Fast Food,4.0,991,No,Yes,300,Fine Dining
+113,Cafe Delight 113,Electronic City,Continental,4.2,1910,No,Yes,200,Fine Dining
+114,The Food Studio 114,MG Road,Continental,4.1,1742,No,No,1000,Quick Bites
+115,Royal Biryani 115,Marathahalli,Desserts,2.8,1567,No,No,800,Quick Bites
+116,Spice Garden 116,Marathahalli,Continental,2.5,205,No,No,1000,Cafe
+117,Taste Hub 117,Whitefield,Italian,4.1,1031,Yes,Yes,800,Casual Dining
+118,Cafe Delight 118,Electronic City,North Indian,3.9,543,Yes,No,400,Fine Dining
+119,Food Junction 119,Jayanagar,Chinese,4.5,1503,No,Yes,400,Fine Dining
+120,Cafe Delight 120,Whitefield,South Indian,3.7,313,Yes,Yes,1000,Fine Dining
+121,Dragon Kitchen 121,Whitefield,South Indian,4.5,62,No,Yes,500,Quick Bites
+122,Cafe Delight 122,MG Road,Fast Food,4.6,1526,Yes,Yes,500,Casual Dining
+123,Taste Hub 123,JP Nagar,Biryani,4.8,911,Yes,No,800,Quick Bites
+124,Green Bowl 124,Koramangala,Chinese,2.6,157,No,No,200,Casual Dining
+125,Royal Biryani 125,JP Nagar,Chinese,3.5,1524,No,Yes,500,Casual Dining
+126,Pizza House 126,MG Road,Fast Food,4.8,1150,Yes,No,300,Fine Dining
+127,Pizza House 127,Jayanagar,Biryani,2.7,1509,No,Yes,500,Quick Bites
+128,Royal Biryani 128,Koramangala,Desserts,2.7,873,Yes,Yes,1000,Quick Bites
+129,Royal Biryani 129,Indiranagar,Cafe,3.0,2275,Yes,Yes,1000,Cafe
+130,The Food Studio 130,Indiranagar,Cafe,2.5,597,Yes,No,1000,Cafe
+131,Urban Tadka 131,BTM,Chinese,2.5,979,No,Yes,300,Quick Bites
+132,Spice Garden 132,Indiranagar,Fast Food,3.8,265,No,No,1000,Quick Bites
+133,Dragon Kitchen 133,MG Road,South Indian,3.6,912,Yes,No,500,Casual Dining
+134,Spice Garden 134,Electronic City,Fast Food,3.6,447,No,No,200,Casual Dining
+135,The Food Studio 135,MG Road,Chinese,2.7,1131,No,No,600,Quick Bites
+136,Pizza House 136,JP Nagar,Cafe,3.6,473,Yes,No,500,Cafe
+137,Green Bowl 137,Whitefield,Desserts,3.5,394,No,No,400,Quick Bites
+138,The Food Studio 138,Indiranagar,Desserts,2.7,354,Yes,No,200,Quick Bites
+139,Food Junction 139,JP Nagar,North Indian,4.0,2305,No,Yes,500,Quick Bites
+140,Green Bowl 140,BTM,Continental,4.0,1445,Yes,Yes,300,Fine Dining
+141,Royal Biryani 141,Koramangala,Biryani,4.6,1510,Yes,No,600,Cafe
+142,Green Bowl 142,JP Nagar,Cafe,4.0,2285,Yes,No,200,Cafe
+143,Cafe Delight 143,HSR Layout,Biryani,3.4,748,Yes,No,200,Cafe
+144,Spice Garden 144,Koramangala,Pizza,3.0,1724,No,No,300,Quick Bites
+145,Cafe Delight 145,Whitefield,Cafe,4.0,220,Yes,Yes,1000,Casual Dining
+146,Urban Tadka 146,HSR Layout,Desserts,4.2,1994,No,No,400,Cafe
+147,Dragon Kitchen 147,Koramangala,Biryani,3.6,1165,No,No,200,Cafe
+148,Green Bowl 148,MG Road,North Indian,2.5,1239,Yes,Yes,1000,Quick Bites
+149,Cafe Delight 149,Whitefield,South Indian,2.5,1768,Yes,Yes,500,Cafe
+150,Dragon Kitchen 150,JP Nagar,Biryani,2.7,178,No,Yes,500,Casual Dining
+151,The Food Studio 151,MG Road,Fast Food,3.9,1715,No,Yes,500,Casual Dining
+152,The Food Studio 152,Indiranagar,Cafe,3.7,1487,Yes,No,1000,Casual Dining
+153,Royal Biryani 153,Marathahalli,Cafe,3.5,327,No,No,800,Quick Bites
+154,Royal Biryani 154,Whitefield,Chinese,2.7,472,Yes,No,400,Cafe
+155,Royal Biryani 155,Koramangala,Chinese,3.1,715,Yes,Yes,300,Fine Dining
+156,Pizza House 156,MG Road,Cafe,3.6,2317,No,No,300,Fine Dining
+157,Urban Tadka 157,Electronic City,Desserts,4.1,1130,Yes,No,600,Casual Dining
+158,Cafe Delight 158,Electronic City,Desserts,2.6,1515,No,Yes,800,Casual Dining
+159,Taste Hub 159,MG Road,Pizza,3.5,2382,Yes,No,1000,Cafe
+160,The Food Studio 160,MG Road,Desserts,3.8,258,No,Yes,1000,Quick Bites
+161,Urban Tadka 161,JP Nagar,Chinese,2.6,1798,No,Yes,400,Quick Bites
+162,Cafe Delight 162,Marathahalli,Fast Food,4.4,2453,Yes,No,200,Quick Bites
+163,Urban Tadka 163,JP Nagar,Fast Food,3.2,2473,Yes,No,200,Cafe
+164,The Food Studio 164,HSR Layout,Fast Food,2.8,352,No,No,800,Quick Bites
+165,Food Junction 165,JP Nagar,South Indian,4.1,1739,No,Yes,400,Quick Bites
+166,Food Junction 166,Jayanagar,Biryani,4.9,1996,Yes,Yes,300,Cafe
+167,Urban Tadka 167,HSR Layout,South Indian,3.8,2215,Yes,No,1000,Cafe
+168,Taste Hub 168,Marathahalli,Chinese,2.9,683,No,Yes,500,Quick Bites
+169,Royal Biryani 169,Electronic City,Cafe,3.2,1843,Yes,Yes,400,Fine Dining
+170,Royal Biryani 170,Whitefield,Cafe,5.0,1896,No,No,600,Fine Dining
+171,Food Junction 171,Jayanagar,Cafe,2.8,1029,Yes,No,1000,Quick Bites
+172,Dragon Kitchen 172,Koramangala,Pizza,4.6,1172,Yes,Yes,400,Fine Dining
+173,Dragon Kitchen 173,Indiranagar,Fast Food,2.7,914,No,No,200,Fine Dining
+174,Spice Garden 174,Marathahalli,Pizza,3.4,1586,Yes,No,300,Casual Dining
+175,The Food Studio 175,Koramangala,Biryani,4.5,568,Yes,No,1000,Fine Dining
+176,Food Junction 176,Electronic City,Desserts,4.0,329,Yes,No,300,Cafe
+177,Dragon Kitchen 177,MG Road,Pizza,3.6,1185,Yes,No,200,Casual Dining
+178,Royal Biryani 178,Marathahalli,Cafe,3.6,459,No,Yes,800,Cafe
+179,Food Junction 179,HSR Layout,Fast Food,2.5,1450,Yes,No,300,Casual Dining
+180,Dragon Kitchen 180,Whitefield,South Indian,4.9,2233,Yes,No,1000,Fine Dining
+181,Spice Garden 181,Marathahalli,Biryani,3.1,71,No,Yes,400,Cafe
+182,Urban Tadka 182,MG Road,Biryani,2.8,1448,No,Yes,1000,Fine Dining
+183,Pizza House 183,Indiranagar,Chinese,2.7,1879,Yes,No,300,Casual Dining
+184,Royal Biryani 184,BTM,Biryani,4.8,2116,No,No,400,Casual Dining
+185,Royal Biryani 185,HSR Layout,Biryani,4.7,200,No,No,200,Quick Bites
+186,Green Bowl 186,Marathahalli,Desserts,4.7,1588,No,Yes,500,Fine Dining
+187,The Food Studio 187,JP Nagar,Continental,4.5,1743,Yes,No,600,Cafe
+188,Dragon Kitchen 188,HSR Layout,Biryani,2.8,1348,No,No,500,Fine Dining
+189,Food Junction 189,Electronic City,Biryani,3.6,1449,No,No,800,Casual Dining
+190,Urban Tadka 190,Marathahalli,Biryani,3.8,660,Yes,Yes,1000,Fine Dining
+191,Spice Garden 191,Indiranagar,South Indian,3.1,1505,No,No,600,Casual Dining
+192,Taste Hub 192,Indiranagar,Desserts,4.9,1528,No,Yes,600,Cafe
+193,Dragon Kitchen 193,Whitefield,Fast Food,3.3,1146,Yes,Yes,200,Cafe
+194,Pizza House 194,JP Nagar,Fast Food,4.8,487,No,No,800,Fine Dining
+195,Royal Biryani 195,MG Road,Continental,4.2,2016,Yes,Yes,300,Casual Dining
+196,Pizza House 196,Indiranagar,Desserts,5.0,1314,No,Yes,600,Quick Bites
+197,Cafe Delight 197,Indiranagar,Chinese,4.5,2088,Yes,Yes,300,Cafe
+198,Royal Biryani 198,Electronic City,North Indian,3.4,2349,No,No,1000,Cafe
+199,Taste Hub 199,Koramangala,South Indian,3.3,1965,No,No,1000,Casual Dining
+200,Food Junction 200,Whitefield,South Indian,3.6,2124,No,Yes,1000,Cafe
+201,Food Junction 201,Marathahalli,Pizza,4.8,231,Yes,Yes,400,Cafe
+202,Food Junction 202,Whitefield,Italian,3.4,2130,No,Yes,400,Cafe
+203,Dragon Kitchen 203,HSR Layout,Chinese,4.1,2190,Yes,Yes,600,Cafe
+204,Food Junction 204,MG Road,Cafe,3.3,2313,Yes,Yes,200,Casual Dining
+205,Taste Hub 205,HSR Layout,Italian,4.4,1711,Yes,No,800,Quick Bites
+206,Cafe Delight 206,Electronic City,Italian,4.5,1668,No,No,200,Casual Dining
+207,Food Junction 207,Electronic City,Fast Food,3.7,840,No,Yes,400,Quick Bites
+208,The Food Studio 208,Marathahalli,Chinese,4.4,2114,Yes,No,300,Fine Dining
+209,Urban Tadka 209,HSR Layout,Desserts,3.1,401,Yes,No,500,Fine Dining
+210,Royal Biryani 210,Indiranagar,Biryani,4.8,1285,Yes,Yes,500,Fine Dining
+211,Pizza House 211,HSR Layout,Desserts,2.6,1615,No,Yes,300,Quick Bites
+212,Spice Garden 212,BTM,Continental,3.7,1932,No,Yes,1000,Casual Dining
+213,Green Bowl 213,Indiranagar,Continental,4.3,1656,No,Yes,500,Casual Dining
+214,Taste Hub 214,JP Nagar,Italian,3.4,1187,Yes,No,600,Fine Dining
+215,Dragon Kitchen 215,HSR Layout,Cafe,4.2,491,Yes,Yes,500,Quick Bites
+216,The Food Studio 216,JP Nagar,Biryani,4.4,820,No,Yes,200,Casual Dining
+217,Food Junction 217,Whitefield,Desserts,3.8,615,Yes,No,600,Quick Bites
+218,Food Junction 218,Marathahalli,Cafe,4.3,1230,No,No,800,Quick Bites
+219,Pizza House 219,BTM,Biryani,3.3,453,No,No,1000,Casual Dining
+220,Taste Hub 220,Electronic City,Continental,4.9,2374,Yes,Yes,600,Fine Dining
+221,Food Junction 221,JP Nagar,Cafe,4.4,1562,Yes,Yes,200,Casual Dining
+222,Royal Biryani 222,BTM,Desserts,3.3,625,No,Yes,500,Fine Dining
+223,Spice Garden 223,Indiranagar,Pizza,3.0,1336,No,No,400,Cafe
+224,Pizza House 224,JP Nagar,Biryani,3.9,1087,No,Yes,300,Quick Bites
+225,Dragon Kitchen 225,HSR Layout,Italian,4.9,1224,No,Yes,800,Fine Dining
+226,The Food Studio 226,Electronic City,Biryani,3.9,1125,No,Yes,600,Fine Dining
+227,Green Bowl 227,Whitefield,Chinese,3.2,1183,Yes,No,500,Quick Bites
+228,Pizza House 228,Jayanagar,Italian,4.6,1115,No,Yes,200,Cafe
+229,Royal Biryani 229,BTM,Pizza,3.1,958,Yes,Yes,500,Quick Bites
+230,Pizza House 230,Koramangala,Chinese,2.5,2259,Yes,No,800,Fine Dining
+231,Pizza House 231,Jayanagar,Continental,3.3,247,Yes,Yes,600,Casual Dining
+232,Food Junction 232,Marathahalli,Chinese,4.8,153,No,No,300,Quick Bites
+233,Spice Garden 233,BTM,Continental,3.9,444,No,No,500,Fine Dining
+234,Food Junction 234,JP Nagar,Desserts,3.2,466,No,Yes,800,Fine Dining
+235,Cafe Delight 235,Indiranagar,North Indian,4.3,1213,Yes,Yes,600,Fine Dining
+236,Green Bowl 236,JP Nagar,Biryani,2.7,395,Yes,Yes,500,Quick Bites
+237,Royal Biryani 237,BTM,Continental,3.5,1834,No,No,400,Casual Dining
+238,Cafe Delight 238,Whitefield,Italian,2.7,489,No,No,300,Fine Dining
+239,Dragon Kitchen 239,HSR Layout,South Indian,4.1,1213,No,Yes,300,Cafe
+240,Pizza House 240,Indiranagar,Desserts,4.4,2486,No,No,800,Fine Dining
+241,Dragon Kitchen 241,Jayanagar,Italian,4.2,2445,Yes,No,600,Quick Bites
+242,Urban Tadka 242,MG Road,South Indian,2.7,2248,Yes,Yes,300,Quick Bites
+243,Dragon Kitchen 243,Electronic City,South Indian,4.2,2393,No,Yes,600,Fine Dining
+244,Spice Garden 244,Electronic City,Chinese,3.8,1876,Yes,No,800,Quick Bites
+245,Spice Garden 245,Marathahalli,Continental,4.5,897,Yes,Yes,500,Quick Bites
+246,Urban Tadka 246,JP Nagar,North Indian,4.8,287,No,Yes,400,Fine Dining
+247,Food Junction 247,Indiranagar,Fast Food,3.4,1571,No,No,500,Casual Dining
+248,Dragon Kitchen 248,Indiranagar,Biryani,2.8,2205,No,Yes,800,Cafe
+249,Spice Garden 249,BTM,Continental,3.7,2235,No,No,1000,Cafe
+250,Royal Biryani 250,Electronic City,Biryani,2.9,777,Yes,Yes,1000,Fine Dining
+251,Taste Hub 251,BTM,Italian,3.0,418,Yes,No,600,Casual Dining
+252,Royal Biryani 252,BTM,Fast Food,3.6,2215,Yes,Yes,300,Quick Bites
+253,Royal Biryani 253,MG Road,Biryani,3.9,1318,Yes,No,300,Cafe
+254,Green Bowl 254,HSR Layout,Continental,2.7,2428,Yes,No,600,Fine Dining
+255,Spice Garden 255,Whitefield,Fast Food,4.5,1310,No,No,300,Quick Bites
+256,Green Bowl 256,Indiranagar,Pizza,3.7,928,No,Yes,1000,Fine Dining
+257,Spice Garden 257,JP Nagar,Fast Food,4.9,2287,Yes,No,300,Quick Bites
+258,Royal Biryani 258,Whitefield,South Indian,4.8,1524,Yes,Yes,200,Quick Bites
+259,Green Bowl 259,MG Road,Cafe,2.6,303,Yes,Yes,500,Cafe
+260,The Food Studio 260,HSR Layout,North Indian,3.0,783,Yes,No,300,Cafe
+261,Green Bowl 261,Jayanagar,Pizza,3.3,1164,No,No,600,Quick Bites
+262,Cafe Delight 262,HSR Layout,Biryani,3.8,2041,No,Yes,1000,Fine Dining
+263,The Food Studio 263,Jayanagar,Biryani,3.3,192,Yes,Yes,200,Quick Bites
+264,Dragon Kitchen 264,MG Road,Cafe,4.3,1214,Yes,Yes,400,Cafe
+265,Green Bowl 265,MG Road,Italian,3.7,1387,No,No,800,Fine Dining
+266,Pizza House 266,Indiranagar,Biryani,2.9,2243,No,Yes,600,Casual Dining
+267,Dragon Kitchen 267,BTM,South Indian,4.9,203,Yes,No,300,Cafe
+268,Urban Tadka 268,Indiranagar,North Indian,3.0,1872,No,Yes,600,Fine Dining
+269,Pizza House 269,BTM,North Indian,3.8,1689,Yes,Yes,600,Quick Bites
+270,Dragon Kitchen 270,HSR Layout,North Indian,3.8,1768,Yes,Yes,200,Cafe
+271,Royal Biryani 271,Jayanagar,Cafe,3.8,1456,No,No,200,Quick Bites
+272,Green Bowl 272,Electronic City,Cafe,3.1,930,No,Yes,800,Casual Dining
+273,Urban Tadka 273,Marathahalli,Fast Food,3.4,1954,Yes,Yes,800,Cafe
+274,Urban Tadka 274,Electronic City,Fast Food,4.1,1361,Yes,Yes,300,Cafe
+275,Taste Hub 275,Electronic City,Continental,2.6,309,No,Yes,300,Quick Bites
+276,Spice Garden 276,Jayanagar,Cafe,2.9,1636,Yes,No,300,Cafe
+277,Taste Hub 277,Marathahalli,Pizza,3.3,578,Yes,No,200,Casual Dining
+278,Green Bowl 278,Jayanagar,South Indian,3.4,2444,No,No,200,Quick Bites
+279,Pizza House 279,Electronic City,Italian,3.4,1542,No,Yes,800,Fine Dining
+280,Urban Tadka 280,MG Road,Continental,4.5,306,Yes,No,300,Fine Dining
+281,Food Junction 281,Marathahalli,Biryani,3.4,379,Yes,No,500,Quick Bites
+282,Cafe Delight 282,Koramangala,Chinese,2.7,1770,No,No,200,Casual Dining
+283,Urban Tadka 283,Whitefield,Pizza,2.7,2454,No,No,200,Quick Bites
+284,Green Bowl 284,Marathahalli,South Indian,4.3,2296,Yes,Yes,800,Fine Dining
+285,Food Junction 285,Indiranagar,Continental,3.3,2024,Yes,Yes,300,Fine Dining
+286,Cafe Delight 286,Marathahalli,Continental,3.7,320,No,No,300,Fine Dining
+287,Taste Hub 287,MG Road,Italian,3.6,559,No,Yes,500,Quick Bites
+288,Taste Hub 288,Marathahalli,Biryani,3.6,1768,Yes,No,400,Cafe
+289,Pizza House 289,Whitefield,Chinese,4.9,1312,No,No,600,Cafe
+290,The Food Studio 290,Marathahalli,Continental,4.5,1614,No,Yes,600,Cafe
+291,Taste Hub 291,JP Nagar,Chinese,4.2,2258,Yes,No,800,Cafe
+292,Pizza House 292,HSR Layout,South Indian,4.5,1680,No,Yes,800,Quick Bites
+293,Royal Biryani 293,HSR Layout,Chinese,4.3,1549,Yes,No,600,Fine Dining
+294,Taste Hub 294,Marathahalli,Pizza,3.8,1718,Yes,No,800,Casual Dining
+295,Urban Tadka 295,Jayanagar,Biryani,2.9,186,No,No,1000,Fine Dining
+296,Urban Tadka 296,BTM,South Indian,3.1,2096,Yes,No,400,Fine Dining
+297,Pizza House 297,MG Road,Pizza,2.9,105,No,Yes,400,Fine Dining
+298,Urban Tadka 298,Koramangala,Chinese,3.4,1410,No,Yes,600,Fine Dining
+299,The Food Studio 299,Electronic City,South Indian,3.6,1858,No,Yes,400,Casual Dining
+300,Urban Tadka 300,BTM,Biryani,4.1,678,Yes,Yes,600,Cafe
+301,The Food Studio 301,JP Nagar,Fast Food,4.9,954,No,Yes,300,Fine Dining
+302,Green Bowl 302,BTM,Cafe,4.7,1846,No,No,200,Cafe
+303,Royal Biryani 303,HSR Layout,South Indian,3.9,2204,Yes,No,400,Cafe
+304,Pizza House 304,Koramangala,Continental,4.2,2009,No,No,600,Fine Dining
+305,Taste Hub 305,Koramangala,Biryani,3.4,1880,Yes,No,600,Casual Dining
+306,Food Junction 306,Whitefield,South Indian,3.1,484,Yes,No,800,Cafe
+307,Dragon Kitchen 307,Marathahalli,Fast Food,4.0,2359,No,No,300,Fine Dining
+308,Dragon Kitchen 308,Indiranagar,Pizza,2.9,1188,Yes,Yes,400,Fine Dining
+309,Taste Hub 309,BTM,Biryani,4.9,1989,Yes,Yes,1000,Fine Dining
+310,Dragon Kitchen 310,JP Nagar,Desserts,3.5,2019,No,No,500,Cafe
+311,Urban Tadka 311,MG Road,North Indian,4.5,908,No,Yes,400,Cafe
+312,Dragon Kitchen 312,HSR Layout,Chinese,4.5,2321,No,Yes,600,Casual Dining
+313,Cafe Delight 313,JP Nagar,Biryani,3.9,175,No,Yes,500,Casual Dining
+314,Royal Biryani 314,HSR Layout,North Indian,3.6,1432,Yes,No,1000,Casual Dining
+315,Royal Biryani 315,Jayanagar,Cafe,4.2,1758,Yes,Yes,1000,Cafe
+316,Royal Biryani 316,BTM,Cafe,3.4,1156,Yes,No,800,Quick Bites
+317,Cafe Delight 317,MG Road,Continental,4.9,2112,Yes,Yes,1000,Fine Dining
+318,Spice Garden 318,HSR Layout,Chinese,4.3,548,Yes,Yes,800,Quick Bites
+319,Royal Biryani 319,Marathahalli,Desserts,2.9,1105,No,No,500,Casual Dining
+320,Urban Tadka 320,Marathahalli,Pizza,4.4,1516,No,No,400,Casual Dining
+321,Urban Tadka 321,Electronic City,Biryani,4.6,2194,No,Yes,500,Cafe
+322,Pizza House 322,HSR Layout,Biryani,4.6,1388,Yes,No,1000,Quick Bites
+323,Spice Garden 323,BTM,South Indian,4.1,1887,Yes,Yes,1000,Cafe
+324,Pizza House 324,Electronic City,North Indian,5.0,1757,Yes,Yes,800,Quick Bites
+325,Food Junction 325,HSR Layout,South Indian,4.1,1030,Yes,No,800,Cafe
+326,Spice Garden 326,Marathahalli,Continental,4.3,964,No,Yes,800,Casual Dining
+327,Spice Garden 327,Jayanagar,Desserts,2.7,2436,Yes,No,200,Casual Dining
+328,The Food Studio 328,Koramangala,Fast Food,4.2,1961,Yes,Yes,500,Casual Dining
+329,Urban Tadka 329,Koramangala,Biryani,3.4,1230,Yes,No,1000,Cafe
+330,Food Junction 330,Koramangala,Pizza,3.9,677,No,No,800,Cafe
+331,Food Junction 331,Marathahalli,Cafe,4.2,894,Yes,Yes,300,Casual Dining
+332,Taste Hub 332,Marathahalli,Biryani,4.9,1293,Yes,Yes,400,Casual Dining
+333,Royal Biryani 333,JP Nagar,Cafe,4.0,2493,No,Yes,1000,Quick Bites
+334,Royal Biryani 334,JP Nagar,Cafe,3.8,1609,No,Yes,1000,Cafe
+335,Pizza House 335,Marathahalli,South Indian,3.1,2437,Yes,Yes,400,Quick Bites
+336,Food Junction 336,Marathahalli,Cafe,3.6,2242,Yes,No,1000,Casual Dining
+337,Spice Garden 337,MG Road,South Indian,2.5,888,Yes,Yes,1000,Fine Dining
+338,Dragon Kitchen 338,HSR Layout,Pizza,4.4,1739,No,Yes,800,Cafe
+339,Cafe Delight 339,Koramangala,Continental,2.7,837,Yes,No,500,Casual Dining
+340,Cafe Delight 340,Marathahalli,Italian,2.6,358,No,Yes,500,Casual Dining
+341,Cafe Delight 341,Indiranagar,South Indian,2.5,567,Yes,Yes,500,Quick Bites
+342,Dragon Kitchen 342,JP Nagar,Continental,2.9,524,No,Yes,1000,Casual Dining
+343,The Food Studio 343,Marathahalli,Continental,3.8,1082,Yes,No,500,Quick Bites
+344,Spice Garden 344,Electronic City,Cafe,2.9,649,No,Yes,600,Casual Dining
+345,Royal Biryani 345,JP Nagar,North Indian,2.6,55,Yes,Yes,500,Quick Bites
+346,Green Bowl 346,Indiranagar,Chinese,4.8,149,No,Yes,400,Cafe
+347,Green Bowl 347,Whitefield,Continental,4.6,2346,No,Yes,600,Casual Dining
+348,Food Junction 348,Jayanagar,Pizza,5.0,1647,Yes,No,1000,Quick Bites
+349,Cafe Delight 349,Whitefield,South Indian,3.9,37,No,Yes,400,Quick Bites
+350,Taste Hub 350,Jayanagar,Desserts,3.4,2025,Yes,Yes,300,Casual Dining
+351,Green Bowl 351,BTM,Italian,3.9,44,No,Yes,1000,Fine Dining
+352,Cafe Delight 352,Koramangala,Italian,3.8,980,No,No,200,Cafe
+353,Cafe Delight 353,Koramangala,North Indian,4.8,2133,No,No,500,Casual Dining
+354,Taste Hub 354,Koramangala,Pizza,2.8,1620,Yes,Yes,500,Cafe
+355,Royal Biryani 355,HSR Layout,Continental,4.6,1614,No,No,500,Quick Bites
+356,Royal Biryani 356,Koramangala,Italian,2.8,2399,Yes,Yes,200,Cafe
+357,Pizza House 357,Electronic City,Biryani,3.5,2200,No,Yes,500,Quick Bites
+358,Pizza House 358,HSR Layout,South Indian,2.7,1251,Yes,Yes,1000,Quick Bites
+359,Food Junction 359,Koramangala,Italian,4.9,1628,Yes,No,400,Cafe
+360,Spice Garden 360,Marathahalli,Desserts,3.9,2258,Yes,Yes,500,Casual Dining
+361,Food Junction 361,Koramangala,North Indian,2.7,915,Yes,Yes,1000,Fine Dining
+362,The Food Studio 362,Koramangala,Cafe,4.0,312,Yes,Yes,300,Fine Dining
+363,Food Junction 363,Koramangala,Biryani,2.8,1893,Yes,Yes,600,Fine Dining
+364,Green Bowl 364,Electronic City,North Indian,3.5,1752,Yes,No,300,Cafe
+365,Cafe Delight 365,HSR Layout,Desserts,4.7,146,Yes,No,500,Fine Dining
+366,Dragon Kitchen 366,Electronic City,North Indian,2.7,1573,Yes,No,300,Cafe
+367,Dragon Kitchen 367,BTM,Fast Food,4.5,1475,No,No,400,Quick Bites
+368,Green Bowl 368,HSR Layout,Chinese,2.6,2450,Yes,Yes,1000,Quick Bites
+369,Spice Garden 369,Electronic City,Pizza,3.4,2397,Yes,Yes,200,Cafe
+370,Royal Biryani 370,HSR Layout,Pizza,4.5,234,Yes,No,400,Cafe
+371,Food Junction 371,Jayanagar,Cafe,3.3,1474,Yes,No,600,Cafe
+372,Taste Hub 372,Jayanagar,Desserts,3.9,724,No,Yes,200,Casual Dining
+373,Royal Biryani 373,MG Road,Italian,2.5,1962,Yes,No,600,Cafe
+374,Food Junction 374,Whitefield,Chinese,4.8,1330,Yes,Yes,300,Cafe
+375,Urban Tadka 375,JP Nagar,Biryani,4.9,1535,No,Yes,400,Quick Bites
+376,The Food Studio 376,Indiranagar,Chinese,4.3,1794,No,No,300,Quick Bites
+377,Royal Biryani 377,MG Road,Chinese,3.4,1211,Yes,Yes,800,Casual Dining
+378,Taste Hub 378,Marathahalli,Cafe,2.6,2472,No,Yes,800,Casual Dining
+379,Pizza House 379,Indiranagar,Biryani,4.4,979,No,No,300,Casual Dining
+380,The Food Studio 380,Electronic City,North Indian,3.2,1027,Yes,No,400,Casual Dining
+381,Spice Garden 381,BTM,Fast Food,3.6,1723,Yes,No,500,Fine Dining
+382,The Food Studio 382,JP Nagar,Fast Food,2.8,1968,Yes,Yes,500,Casual Dining
+383,Spice Garden 383,HSR Layout,North Indian,3.3,433,Yes,No,300,Fine Dining
+384,Food Junction 384,Koramangala,Pizza,4.9,386,No,No,800,Casual Dining
+385,Green Bowl 385,Indiranagar,Cafe,4.7,648,Yes,Yes,400,Cafe
+386,Royal Biryani 386,Marathahalli,Pizza,4.3,2217,No,No,400,Cafe
+387,Urban Tadka 387,BTM,Fast Food,3.9,2015,Yes,Yes,400,Casual Dining
+388,Green Bowl 388,Koramangala,Continental,4.6,2463,No,Yes,200,Casual Dining
+389,Royal Biryani 389,Indiranagar,Continental,4.9,1944,Yes,No,1000,Fine Dining
+390,Pizza House 390,Electronic City,Continental,2.7,2233,No,Yes,400,Fine Dining
+391,The Food Studio 391,Indiranagar,Desserts,2.6,1806,No,No,300,Quick Bites
+392,Taste Hub 392,BTM,Chinese,4.4,401,Yes,No,1000,Fine Dining
+393,Taste Hub 393,Jayanagar,Pizza,2.7,1590,No,No,600,Cafe
+394,Pizza House 394,HSR Layout,South Indian,3.5,147,Yes,Yes,1000,Fine Dining
+395,Food Junction 395,Indiranagar,Italian,4.5,521,Yes,No,200,Fine Dining
+396,Royal Biryani 396,Indiranagar,Cafe,3.1,279,Yes,No,600,Fine Dining
+397,Dragon Kitchen 397,Whitefield,Continental,3.8,55,No,Yes,500,Cafe
+398,Food Junction 398,MG Road,Cafe,4.0,415,Yes,Yes,1000,Quick Bites
+399,Dragon Kitchen 399,Whitefield,Fast Food,3.2,1993,No,Yes,300,Quick Bites
+400,Green Bowl 400,Indiranagar,Cafe,4.0,1650,Yes,No,400,Cafe
+401,Spice Garden 401,Electronic City,Continental,4.7,87,No,No,400,Quick Bites
+402,Pizza House 402,Koramangala,Italian,2.8,1819,No,No,800,Fine Dining
+403,Taste Hub 403,Koramangala,Italian,3.6,1672,No,No,1000,Casual Dining
+404,Dragon Kitchen 404,Indiranagar,South Indian,3.3,2080,No,Yes,1000,Casual Dining
+405,Food Junction 405,Jayanagar,Italian,4.6,1026,Yes,No,200,Quick Bites
+406,Royal Biryani 406,HSR Layout,Biryani,4.6,2073,No,Yes,800,Casual Dining
+407,Royal Biryani 407,Whitefield,Desserts,4.0,732,No,No,400,Cafe
+408,Cafe Delight 408,Koramangala,Continental,2.6,208,Yes,Yes,1000,Cafe
+409,Royal Biryani 409,Jayanagar,Continental,4.1,2107,Yes,Yes,500,Cafe
+410,Food Junction 410,MG Road,North Indian,3.1,2496,No,No,500,Fine Dining
+411,The Food Studio 411,Electronic City,Continental,3.0,1242,No,Yes,200,Quick Bites
+412,Dragon Kitchen 412,MG Road,Cafe,3.2,447,No,Yes,400,Quick Bites
+413,The Food Studio 413,HSR Layout,Continental,4.1,1228,Yes,Yes,600,Cafe
+414,Spice Garden 414,MG Road,Fast Food,4.2,578,Yes,No,400,Quick Bites
+415,Green Bowl 415,Marathahalli,Fast Food,4.3,2393,Yes,No,800,Cafe
+416,Dragon Kitchen 416,Electronic City,Biryani,3.8,701,Yes,No,200,Fine Dining
+417,Food Junction 417,HSR Layout,Pizza,4.4,754,No,Yes,300,Quick Bites
+418,Royal Biryani 418,HSR Layout,Fast Food,4.5,1362,No,No,600,Quick Bites
+419,Pizza House 419,Koramangala,Desserts,2.6,2395,Yes,No,300,Casual Dining
+420,Green Bowl 420,JP Nagar,Continental,3.5,622,Yes,Yes,400,Fine Dining
+421,Taste Hub 421,Electronic City,Chinese,3.3,743,Yes,No,400,Cafe
+422,The Food Studio 422,BTM,North Indian,3.6,862,Yes,Yes,500,Casual Dining
+423,Food Junction 423,MG Road,Fast Food,4.1,1657,No,No,500,Casual Dining
+424,Spice Garden 424,JP Nagar,Italian,4.3,62,No,Yes,200,Casual Dining
+425,Royal Biryani 425,Jayanagar,Biryani,3.3,425,No,No,300,Casual Dining
+426,Spice Garden 426,HSR Layout,Continental,3.6,2136,No,No,800,Cafe
+427,The Food Studio 427,Electronic City,Biryani,4.4,680,No,Yes,300,Cafe
+428,Food Junction 428,Jayanagar,North Indian,4.0,697,Yes,No,800,Casual Dining
+429,Green Bowl 429,HSR Layout,Pizza,4.1,2437,Yes,Yes,800,Casual Dining
+430,Spice Garden 430,Koramangala,Fast Food,3.6,511,No,No,800,Cafe
+431,Royal Biryani 431,BTM,Continental,3.6,418,No,Yes,500,Casual Dining
+432,Dragon Kitchen 432,MG Road,South Indian,3.2,440,No,Yes,600,Cafe
+433,Cafe Delight 433,JP Nagar,Italian,3.4,1683,No,Yes,200,Fine Dining
+434,Royal Biryani 434,Electronic City,Biryani,3.1,57,Yes,Yes,1000,Fine Dining
+435,Food Junction 435,Koramangala,Pizza,2.7,419,No,Yes,500,Quick Bites
+436,Cafe Delight 436,Electronic City,North Indian,2.7,720,Yes,No,400,Quick Bites
+437,Green Bowl 437,Koramangala,South Indian,4.6,192,Yes,Yes,800,Cafe
+438,The Food Studio 438,Whitefield,Desserts,4.9,1103,Yes,No,1000,Quick Bites
+439,Food Junction 439,Koramangala,Fast Food,3.5,1874,No,No,800,Fine Dining
+440,Green Bowl 440,Indiranagar,South Indian,2.8,245,Yes,Yes,500,Fine Dining
+441,Taste Hub 441,Electronic City,Chinese,4.0,1473,Yes,Yes,500,Fine Dining
+442,Urban Tadka 442,Marathahalli,Desserts,2.6,1076,No,Yes,800,Cafe
+443,The Food Studio 443,JP Nagar,Pizza,4.2,395,No,Yes,500,Quick Bites
+444,Green Bowl 444,Indiranagar,Pizza,4.7,228,Yes,Yes,600,Fine Dining
+445,Pizza House 445,Indiranagar,South Indian,4.4,1318,Yes,No,400,Casual Dining
+446,Dragon Kitchen 446,Jayanagar,Pizza,4.1,1656,Yes,Yes,500,Fine Dining
+447,Taste Hub 447,Electronic City,South Indian,4.6,1836,No,Yes,500,Casual Dining
+448,Urban Tadka 448,Marathahalli,Fast Food,2.6,2254,Yes,Yes,1000,Quick Bites
+449,Dragon Kitchen 449,JP Nagar,Italian,4.1,1873,No,No,1000,Casual Dining
+450,Royal Biryani 450,Electronic City,Biryani,3.9,2462,No,No,800,Fine Dining
+451,Urban Tadka 451,Koramangala,Italian,2.5,1459,No,No,800,Casual Dining
+452,Spice Garden 452,Indiranagar,Desserts,2.9,1681,Yes,No,600,Cafe
+453,Royal Biryani 453,Koramangala,Fast Food,3.0,785,No,Yes,1000,Fine Dining
+454,Spice Garden 454,MG Road,South Indian,4.4,1850,No,Yes,500,Casual Dining
+455,Dragon Kitchen 455,BTM,Pizza,4.8,2401,No,Yes,800,Cafe
+456,Food Junction 456,Koramangala,Fast Food,4.1,2487,No,No,500,Cafe
+457,Cafe Delight 457,Marathahalli,Biryani,4.9,1859,Yes,Yes,500,Quick Bites
+458,Dragon Kitchen 458,Whitefield,Pizza,4.1,827,Yes,No,800,Quick Bites
+459,Food Junction 459,Indiranagar,Pizza,3.9,1325,Yes,No,600,Fine Dining
+460,Taste Hub 460,MG Road,Fast Food,4.2,2191,No,No,1000,Casual Dining
+461,Dragon Kitchen 461,Koramangala,North Indian,3.5,222,Yes,Yes,400,Cafe
+462,Cafe Delight 462,HSR Layout,Chinese,4.6,1213,Yes,Yes,400,Fine Dining
+463,Urban Tadka 463,MG Road,Pizza,4.7,2303,No,Yes,600,Quick Bites
+464,Spice Garden 464,Marathahalli,Fast Food,3.5,1285,Yes,Yes,800,Quick Bites
+465,Royal Biryani 465,MG Road,Desserts,4.6,1511,Yes,Yes,400,Fine Dining
+466,Food Junction 466,Koramangala,Chinese,4.9,2109,Yes,No,200,Fine Dining
+467,Cafe Delight 467,JP Nagar,Continental,2.8,2397,No,Yes,400,Fine Dining
+468,Food Junction 468,BTM,Chinese,4.8,2449,Yes,No,500,Quick Bites
+469,Urban Tadka 469,Whitefield,Pizza,3.0,758,Yes,Yes,500,Fine Dining
+470,Urban Tadka 470,Whitefield,Italian,4.7,1364,No,No,400,Cafe
+471,Taste Hub 471,JP Nagar,Desserts,5.0,41,Yes,No,500,Cafe
+472,Taste Hub 472,MG Road,Italian,4.9,1319,No,Yes,500,Quick Bites
+473,Dragon Kitchen 473,HSR Layout,North Indian,4.8,1540,No,No,200,Quick Bites
+474,Royal Biryani 474,Whitefield,Pizza,2.7,398,Yes,Yes,800,Casual Dining
+475,Royal Biryani 475,Jayanagar,Fast Food,4.6,847,No,Yes,800,Cafe
+476,Spice Garden 476,Electronic City,Biryani,2.6,305,Yes,Yes,1000,Quick Bites
+477,Dragon Kitchen 477,Koramangala,Cafe,4.6,1064,No,No,500,Fine Dining
+478,Green Bowl 478,Whitefield,North Indian,3.5,489,Yes,Yes,1000,Casual Dining
+479,Urban Tadka 479,Whitefield,Pizza,2.8,1239,Yes,No,1000,Fine Dining
+480,Green Bowl 480,Marathahalli,North Indian,3.7,2190,Yes,Yes,800,Fine Dining
+481,Dragon Kitchen 481,HSR Layout,Chinese,3.2,1533,Yes,Yes,200,Casual Dining
+482,Spice Garden 482,MG Road,Cafe,3.5,2247,Yes,No,300,Quick Bites
+483,Royal Biryani 483,Marathahalli,Pizza,2.9,758,Yes,No,300,Casual Dining
+484,Food Junction 484,MG Road,North Indian,4.6,2253,No,Yes,400,Casual Dining
+485,Cafe Delight 485,Koramangala,Italian,4.3,2000,No,No,300,Cafe
+486,Urban Tadka 486,HSR Layout,Cafe,2.7,797,No,No,500,Quick Bites
+487,Taste Hub 487,HSR Layout,Cafe,2.9,2326,No,No,500,Cafe
+488,Spice Garden 488,Whitefield,Italian,4.5,1791,No,No,300,Quick Bites
+489,Pizza House 489,Electronic City,Desserts,3.4,1256,No,Yes,300,Casual Dining
+490,Cafe Delight 490,Indiranagar,Pizza,3.0,318,Yes,Yes,1000,Casual Dining
+491,Taste Hub 491,MG Road,Fast Food,4.4,876,Yes,No,600,Fine Dining
+492,Food Junction 492,Whitefield,Fast Food,3.1,2420,No,Yes,500,Casual Dining
+493,Green Bowl 493,Whitefield,Pizza,2.5,983,Yes,Yes,500,Cafe
+494,Food Junction 494,MG Road,Cafe,4.1,603,No,No,200,Cafe
+495,Pizza House 495,Jayanagar,South Indian,3.2,963,Yes,Yes,600,Quick Bites
+496,Green Bowl 496,Electronic City,Desserts,4.7,168,No,Yes,800,Quick Bites
+497,Cafe Delight 497,MG Road,Pizza,3.9,1547,No,No,600,Casual Dining
+498,Dragon Kitchen 498,HSR Layout,Fast Food,4.9,917,No,No,1000,Quick Bites
+499,Pizza House 499,Electronic City,Cafe,2.5,574,No,Yes,300,Casual Dining
+500,Dragon Kitchen 500,HSR Layout,Italian,2.9,649,No,Yes,800,Cafe
+501,Green Bowl 501,Whitefield,South Indian,3.7,1966,No,Yes,600,Cafe
+502,Green Bowl 502,BTM,Italian,2.6,2354,Yes,Yes,800,Casual Dining
+503,Taste Hub 503,Indiranagar,North Indian,2.9,742,No,Yes,800,Quick Bites
+504,Urban Tadka 504,Jayanagar,Desserts,4.0,1935,No,Yes,300,Fine Dining
+505,Taste Hub 505,Indiranagar,Cafe,4.6,749,No,Yes,800,Quick Bites
+506,Pizza House 506,MG Road,Cafe,2.7,1554,No,Yes,200,Casual Dining
+507,Royal Biryani 507,JP Nagar,Pizza,4.2,617,Yes,Yes,500,Casual Dining
+508,Dragon Kitchen 508,JP Nagar,South Indian,2.7,538,Yes,No,600,Fine Dining
+509,The Food Studio 509,BTM,Pizza,3.6,1979,No,No,600,Casual Dining
+510,Green Bowl 510,Indiranagar,Continental,3.7,957,Yes,No,600,Fine Dining
+511,Cafe Delight 511,Jayanagar,North Indian,4.3,34,Yes,Yes,500,Cafe
+512,The Food Studio 512,Marathahalli,Biryani,2.8,1750,No,No,1000,Fine Dining
+513,Taste Hub 513,Whitefield,Cafe,3.2,1632,Yes,No,600,Fine Dining
+514,Food Junction 514,Whitefield,Pizza,3.9,1044,No,No,1000,Fine Dining
+515,Food Junction 515,Koramangala,Italian,3.6,667,Yes,Yes,600,Fine Dining
+516,The Food Studio 516,JP Nagar,Cafe,4.2,218,Yes,No,800,Casual Dining
+517,Urban Tadka 517,Indiranagar,Desserts,4.8,1788,Yes,Yes,400,Cafe
+518,The Food Studio 518,Koramangala,Cafe,2.6,1579,No,No,800,Casual Dining
+519,Food Junction 519,Electronic City,Desserts,2.5,2127,No,Yes,200,Cafe
+520,Taste Hub 520,Indiranagar,North Indian,3.4,6,Yes,Yes,400,Fine Dining
+521,The Food Studio 521,Marathahalli,Fast Food,4.0,2125,Yes,Yes,200,Quick Bites
+522,Dragon Kitchen 522,MG Road,Biryani,3.4,1137,Yes,Yes,500,Fine Dining
+523,Taste Hub 523,BTM,Continental,2.9,2078,Yes,Yes,600,Quick Bites
+524,The Food Studio 524,Koramangala,Pizza,4.9,2208,No,No,500,Fine Dining
+525,Royal Biryani 525,Whitefield,Desserts,4.2,2408,Yes,No,200,Quick Bites
+526,Urban Tadka 526,Marathahalli,Italian,4.2,946,No,No,400,Casual Dining
+527,Cafe Delight 527,Jayanagar,Continental,2.7,1405,Yes,Yes,500,Quick Bites
+528,The Food Studio 528,Jayanagar,Cafe,3.2,783,No,Yes,300,Cafe
+529,Cafe Delight 529,Jayanagar,Italian,3.0,1027,No,Yes,1000,Casual Dining
+530,Urban Tadka 530,Koramangala,Desserts,4.0,2222,Yes,No,400,Quick Bites
+531,Pizza House 531,MG Road,Continental,3.7,2098,No,No,300,Cafe
+532,Spice Garden 532,JP Nagar,Fast Food,3.7,2219,Yes,No,500,Cafe
+533,Pizza House 533,Koramangala,Pizza,3.7,39,Yes,Yes,500,Casual Dining
+534,The Food Studio 534,Whitefield,Cafe,4.7,771,No,Yes,400,Fine Dining
+535,Taste Hub 535,Whitefield,Biryani,3.0,1741,Yes,No,800,Quick Bites
+536,The Food Studio 536,Marathahalli,Continental,3.6,2345,Yes,Yes,1000,Casual Dining
+537,Cafe Delight 537,Jayanagar,Pizza,3.6,1565,Yes,Yes,1000,Cafe
+538,Pizza House 538,BTM,Chinese,3.6,555,No,No,400,Quick Bites
+539,Dragon Kitchen 539,MG Road,North Indian,3.5,674,Yes,Yes,1000,Quick Bites
+540,Pizza House 540,Koramangala,Desserts,4.4,1069,No,No,600,Quick Bites
+541,The Food Studio 541,BTM,Fast Food,2.8,2485,Yes,Yes,1000,Quick Bites
+542,The Food Studio 542,Whitefield,Pizza,3.7,1835,Yes,No,600,Quick Bites
+543,Pizza House 543,Indiranagar,Chinese,4.1,1386,No,No,1000,Casual Dining
+544,Urban Tadka 544,Indiranagar,Biryani,3.1,1302,No,No,600,Fine Dining
+545,Cafe Delight 545,Electronic City,Biryani,4.4,2138,No,No,300,Cafe
+546,Spice Garden 546,Indiranagar,Italian,4.2,332,Yes,Yes,500,Casual Dining
+547,Urban Tadka 547,Koramangala,Desserts,3.9,112,No,Yes,200,Quick Bites
+548,Taste Hub 548,Indiranagar,South Indian,4.1,1601,No,Yes,300,Quick Bites
+549,Pizza House 549,Indiranagar,Chinese,3.8,703,Yes,Yes,800,Quick Bites
+550,The Food Studio 550,Electronic City,Desserts,4.9,2219,No,No,300,Cafe
+551,Taste Hub 551,MG Road,Desserts,4.1,2315,No,No,400,Fine Dining
+552,Dragon Kitchen 552,Jayanagar,South Indian,3.6,1503,No,No,300,Quick Bites
+553,Spice Garden 553,BTM,Pizza,4.5,563,No,No,500,Casual Dining
+554,Pizza House 554,Electronic City,Continental,2.5,1768,No,Yes,1000,Casual Dining
+555,Dragon Kitchen 555,Whitefield,Italian,3.5,2301,No,No,300,Cafe
+556,Green Bowl 556,Marathahalli,Italian,3.2,1734,Yes,No,400,Quick Bites
+557,Green Bowl 557,Jayanagar,South Indian,3.0,1191,Yes,No,600,Fine Dining
+558,Cafe Delight 558,MG Road,Desserts,3.0,84,Yes,Yes,600,Casual Dining
+559,Food Junction 559,Koramangala,Continental,3.2,1800,Yes,Yes,200,Cafe
+560,Spice Garden 560,Electronic City,Italian,3.4,1281,No,No,500,Casual Dining
+561,The Food Studio 561,Koramangala,Chinese,2.6,1612,Yes,No,300,Cafe
+562,Cafe Delight 562,Marathahalli,North Indian,2.8,1024,No,No,300,Casual Dining
+563,Royal Biryani 563,Electronic City,South Indian,3.8,858,No,No,800,Quick Bites
+564,The Food Studio 564,Indiranagar,North Indian,4.4,2256,Yes,No,500,Quick Bites
+565,Royal Biryani 565,Whitefield,North Indian,4.7,897,Yes,Yes,800,Fine Dining
+566,The Food Studio 566,BTM,Chinese,4.5,2399,Yes,No,1000,Cafe
+567,Spice Garden 567,BTM,Cafe,4.5,1951,Yes,No,1000,Casual Dining
+568,Royal Biryani 568,Indiranagar,Desserts,2.7,1391,Yes,Yes,400,Cafe
+569,Dragon Kitchen 569,Koramangala,Chinese,3.7,1302,No,No,800,Cafe
+570,Spice Garden 570,Marathahalli,Biryani,4.3,1031,Yes,No,800,Fine Dining
+571,Dragon Kitchen 571,HSR Layout,Pizza,4.2,782,Yes,No,400,Fine Dining
+572,Cafe Delight 572,MG Road,Pizza,2.9,2180,Yes,No,400,Quick Bites
+573,Dragon Kitchen 573,Whitefield,Desserts,2.5,2077,No,Yes,200,Quick Bites
+574,Taste Hub 574,Jayanagar,Biryani,4.3,2212,No,Yes,600,Fine Dining
+575,Dragon Kitchen 575,Indiranagar,Cafe,3.2,1683,No,Yes,200,Casual Dining
+576,Spice Garden 576,Indiranagar,Chinese,4.7,832,Yes,No,300,Casual Dining
+577,Spice Garden 577,MG Road,Fast Food,4.1,2158,No,Yes,400,Cafe
+578,Taste Hub 578,Koramangala,North Indian,4.8,859,No,Yes,500,Casual Dining
+579,The Food Studio 579,JP Nagar,Fast Food,4.6,243,No,Yes,800,Casual Dining
+580,Cafe Delight 580,Koramangala,Italian,4.9,402,Yes,Yes,600,Fine Dining
+581,Royal Biryani 581,Jayanagar,Pizza,4.1,2339,Yes,No,800,Casual Dining
+582,Taste Hub 582,Whitefield,Desserts,4.3,1754,Yes,Yes,1000,Cafe
+583,Dragon Kitchen 583,Marathahalli,Pizza,3.3,652,No,No,400,Quick Bites
+584,The Food Studio 584,Marathahalli,Fast Food,4.6,1329,Yes,Yes,500,Quick Bites
+585,The Food Studio 585,Electronic City,Desserts,4.9,5,Yes,No,600,Casual Dining
+586,Dragon Kitchen 586,Indiranagar,Continental,2.5,913,Yes,No,200,Quick Bites
+587,Dragon Kitchen 587,JP Nagar,Pizza,3.9,2346,Yes,Yes,200,Fine Dining
+588,The Food Studio 588,Indiranagar,Chinese,3.2,2389,Yes,Yes,400,Quick Bites
+589,Urban Tadka 589,MG Road,Fast Food,3.9,895,Yes,No,1000,Fine Dining
+590,Food Junction 590,Electronic City,Cafe,4.5,395,No,Yes,800,Fine Dining
+591,Urban Tadka 591,BTM,Biryani,3.4,1783,No,Yes,1000,Cafe
+592,Taste Hub 592,BTM,Fast Food,2.6,2152,Yes,No,600,Cafe
+593,The Food Studio 593,JP Nagar,Italian,2.9,1614,No,Yes,300,Fine Dining
+594,Cafe Delight 594,Marathahalli,Chinese,2.8,343,No,Yes,600,Fine Dining
+595,Cafe Delight 595,Koramangala,Fast Food,3.8,539,Yes,No,600,Cafe
+596,Pizza House 596,Marathahalli,Cafe,3.0,2152,Yes,Yes,200,Quick Bites
+597,Green Bowl 597,Whitefield,Cafe,2.7,1699,No,No,400,Cafe
+598,The Food Studio 598,Whitefield,Cafe,4.1,1253,Yes,No,600,Fine Dining
+599,Taste Hub 599,Indiranagar,Desserts,2.6,961,Yes,No,300,Casual Dining
+600,Urban Tadka 600,BTM,Italian,4.9,609,No,Yes,400,Casual Dining
+601,Cafe Delight 601,Electronic City,Desserts,2.6,861,Yes,Yes,600,Quick Bites
+602,Dragon Kitchen 602,Electronic City,Cafe,4.3,583,Yes,No,600,Casual Dining
+603,Cafe Delight 603,Indiranagar,North Indian,3.2,1116,Yes,No,800,Casual Dining
+604,Urban Tadka 604,Marathahalli,Continental,4.2,1480,Yes,Yes,400,Fine Dining
+605,Royal Biryani 605,Marathahalli,Pizza,4.9,412,No,No,1000,Casual Dining
+606,Food Junction 606,Jayanagar,Pizza,4.9,2301,Yes,Yes,300,Quick Bites
+607,The Food Studio 607,Electronic City,Fast Food,4.4,80,No,No,400,Quick Bites
+608,Royal Biryani 608,JP Nagar,Continental,4.5,1060,No,Yes,600,Quick Bites
+609,Royal Biryani 609,Indiranagar,Biryani,4.7,567,Yes,No,600,Cafe
+610,Green Bowl 610,Jayanagar,Cafe,2.9,1284,No,No,600,Cafe
+611,Royal Biryani 611,Indiranagar,Cafe,3.9,833,Yes,No,800,Cafe
+612,Green Bowl 612,Indiranagar,Cafe,4.8,1305,Yes,Yes,300,Quick Bites
+613,Food Junction 613,BTM,Biryani,4.7,1700,No,No,500,Quick Bites
+614,Food Junction 614,Jayanagar,South Indian,2.8,112,No,Yes,600,Cafe
+615,Royal Biryani 615,BTM,Biryani,2.7,1957,Yes,No,800,Quick Bites
+616,Food Junction 616,Marathahalli,Desserts,3.7,675,Yes,Yes,200,Fine Dining
+617,Spice Garden 617,HSR Layout,Fast Food,3.1,835,Yes,Yes,300,Fine Dining
+618,Taste Hub 618,Electronic City,Biryani,4.7,1015,No,No,1000,Casual Dining
+619,Taste Hub 619,Marathahalli,Biryani,3.5,2347,Yes,Yes,500,Fine Dining
+620,Spice Garden 620,Jayanagar,Pizza,3.8,165,No,Yes,300,Quick Bites
+621,Pizza House 621,Marathahalli,Continental,4.4,1176,No,Yes,500,Quick Bites
+622,Taste Hub 622,BTM,Pizza,4.8,1903,No,Yes,800,Casual Dining
+623,Food Junction 623,MG Road,Pizza,2.8,1698,No,No,200,Cafe
+624,Pizza House 624,MG Road,Italian,4.7,374,No,No,800,Cafe
+625,Urban Tadka 625,Koramangala,South Indian,4.3,1491,Yes,No,800,Cafe
+626,Green Bowl 626,JP Nagar,Fast Food,2.6,704,No,Yes,300,Cafe
+627,Food Junction 627,BTM,Fast Food,3.3,1832,No,Yes,200,Cafe
+628,Royal Biryani 628,BTM,Cafe,4.4,55,No,No,1000,Fine Dining
+629,Dragon Kitchen 629,BTM,Cafe,4.7,979,Yes,No,500,Fine Dining
+630,Pizza House 630,Koramangala,Cafe,4.0,1007,No,Yes,200,Cafe
+631,Food Junction 631,BTM,Biryani,2.6,137,No,No,200,Casual Dining
+632,Urban Tadka 632,Marathahalli,Chinese,2.9,1169,Yes,No,800,Quick Bites
+633,Spice Garden 633,Koramangala,Continental,3.3,1557,Yes,No,1000,Casual Dining
+634,Cafe Delight 634,Electronic City,Chinese,2.8,1129,No,No,600,Cafe
+635,Royal Biryani 635,MG Road,North Indian,2.8,2171,Yes,No,800,Quick Bites
+636,Green Bowl 636,MG Road,Biryani,3.1,2360,No,Yes,600,Fine Dining
+637,Dragon Kitchen 637,Electronic City,Desserts,4.5,958,No,Yes,200,Casual Dining
+638,Spice Garden 638,Electronic City,South Indian,4.3,854,No,No,200,Quick Bites
+639,The Food Studio 639,JP Nagar,Italian,2.5,829,No,No,1000,Casual Dining
+640,Cafe Delight 640,HSR Layout,Pizza,3.9,30,Yes,No,400,Fine Dining
+641,Taste Hub 641,MG Road,North Indian,4.6,799,No,No,800,Fine Dining
+642,Pizza House 642,BTM,Chinese,3.7,1891,No,No,1000,Fine Dining
+643,Spice Garden 643,JP Nagar,Continental,3.9,1297,Yes,Yes,600,Quick Bites
+644,The Food Studio 644,Koramangala,Chinese,3.2,132,No,No,800,Cafe
+645,Taste Hub 645,MG Road,Fast Food,3.0,483,No,No,800,Casual Dining
+646,Cafe Delight 646,Marathahalli,South Indian,3.7,978,No,No,1000,Quick Bites
+647,Royal Biryani 647,JP Nagar,Continental,2.9,1537,Yes,Yes,200,Fine Dining
+648,Dragon Kitchen 648,BTM,Desserts,4.8,636,Yes,No,500,Quick Bites
+649,The Food Studio 649,Indiranagar,South Indian,4.6,2119,Yes,Yes,800,Casual Dining
+650,Pizza House 650,Marathahalli,Pizza,2.8,1278,Yes,Yes,400,Fine Dining
+651,Spice Garden 651,Koramangala,Pizza,4.4,1284,Yes,No,800,Cafe
+652,The Food Studio 652,Jayanagar,Italian,3.2,2185,No,No,800,Casual Dining
+653,Cafe Delight 653,Indiranagar,Chinese,3.2,67,Yes,Yes,600,Quick Bites
+654,Dragon Kitchen 654,Whitefield,Continental,2.9,1165,Yes,Yes,200,Quick Bites
+655,Taste Hub 655,Whitefield,Pizza,3.6,537,Yes,No,800,Casual Dining
+656,Urban Tadka 656,Marathahalli,North Indian,2.7,1610,Yes,No,600,Quick Bites
+657,Cafe Delight 657,Whitefield,Italian,4.3,2190,Yes,No,600,Cafe
+658,Urban Tadka 658,Electronic City,South Indian,3.6,1911,No,Yes,300,Cafe
+659,Taste Hub 659,HSR Layout,Biryani,3.5,1358,No,No,500,Casual Dining
+660,Urban Tadka 660,Electronic City,South Indian,3.4,1894,Yes,No,1000,Quick Bites
+661,Taste Hub 661,MG Road,Chinese,3.8,1666,Yes,No,600,Casual Dining
+662,Cafe Delight 662,JP Nagar,Desserts,3.5,1698,Yes,Yes,600,Cafe
+663,Pizza House 663,Marathahalli,South Indian,3.4,2425,No,No,600,Quick Bites
+664,Dragon Kitchen 664,Jayanagar,Chinese,4.2,324,No,Yes,600,Fine Dining
+665,The Food Studio 665,JP Nagar,South Indian,4.6,726,No,No,200,Casual Dining
+666,Taste Hub 666,Marathahalli,Biryani,3.7,256,Yes,Yes,1000,Cafe
+667,Taste Hub 667,BTM,Chinese,4.2,1860,No,No,600,Fine Dining
+668,Royal Biryani 668,Jayanagar,Biryani,3.2,1252,No,No,200,Casual Dining
+669,Taste Hub 669,JP Nagar,Fast Food,4.6,1209,Yes,No,600,Casual Dining
+670,Spice Garden 670,JP Nagar,Biryani,2.8,1160,Yes,Yes,500,Fine Dining
+671,The Food Studio 671,Marathahalli,Fast Food,3.5,2237,Yes,Yes,500,Cafe
+672,Royal Biryani 672,JP Nagar,Fast Food,4.6,1480,No,Yes,400,Cafe
+673,Food Junction 673,BTM,South Indian,4.1,594,No,No,300,Casual Dining
+674,Food Junction 674,Marathahalli,Desserts,4.7,2480,No,Yes,500,Fine Dining
+675,Dragon Kitchen 675,Electronic City,Fast Food,3.4,766,No,Yes,600,Fine Dining
+676,Royal Biryani 676,JP Nagar,Continental,3.5,2242,No,Yes,200,Fine Dining
+677,The Food Studio 677,Koramangala,Cafe,3.7,332,Yes,No,500,Casual Dining
+678,Dragon Kitchen 678,MG Road,South Indian,3.1,324,No,Yes,400,Casual Dining
+679,Pizza House 679,Electronic City,Pizza,4.8,2355,No,No,400,Quick Bites
+680,Cafe Delight 680,Indiranagar,North Indian,4.2,2452,No,No,200,Fine Dining
+681,Taste Hub 681,Indiranagar,Cafe,2.6,1200,Yes,No,500,Casual Dining
+682,Food Junction 682,JP Nagar,South Indian,4.6,1143,No,Yes,600,Quick Bites
+683,Cafe Delight 683,HSR Layout,North Indian,4.4,2478,Yes,Yes,800,Fine Dining
+684,The Food Studio 684,Indiranagar,Continental,4.5,972,No,Yes,1000,Casual Dining
+685,The Food Studio 685,Koramangala,Chinese,4.0,636,No,No,1000,Fine Dining
+686,Royal Biryani 686,Electronic City,Chinese,3.0,1418,Yes,No,1000,Casual Dining
+687,Spice Garden 687,Indiranagar,Desserts,3.5,1239,No,Yes,500,Fine Dining
+688,Pizza House 688,HSR Layout,Chinese,3.8,1785,Yes,No,1000,Fine Dining
+689,Green Bowl 689,Whitefield,Pizza,4.2,173,Yes,No,1000,Fine Dining
+690,Taste Hub 690,HSR Layout,Biryani,3.2,407,No,No,500,Cafe
+691,Taste Hub 691,Jayanagar,Pizza,3.3,741,No,Yes,800,Casual Dining
+692,Urban Tadka 692,BTM,Fast Food,2.7,430,No,No,300,Quick Bites
+693,Cafe Delight 693,Jayanagar,North Indian,2.6,381,Yes,Yes,600,Casual Dining
+694,Urban Tadka 694,Koramangala,Cafe,2.8,2323,Yes,Yes,800,Cafe
+695,Cafe Delight 695,HSR Layout,Desserts,4.2,315,No,No,1000,Fine Dining
+696,The Food Studio 696,HSR Layout,Chinese,4.5,1140,Yes,No,500,Quick Bites
+697,Spice Garden 697,HSR Layout,Continental,2.9,289,No,Yes,600,Fine Dining
+698,Food Junction 698,Electronic City,South Indian,2.9,1771,Yes,Yes,500,Quick Bites
+699,Urban Tadka 699,BTM,South Indian,2.7,1031,No,Yes,500,Cafe
+700,Spice Garden 700,BTM,Fast Food,3.2,1355,No,Yes,600,Fine Dining
+701,Pizza House 701,Marathahalli,Fast Food,4.6,292,Yes,Yes,500,Fine Dining
+702,Urban Tadka 702,MG Road,Pizza,4.8,1475,No,No,500,Casual Dining
+703,Urban Tadka 703,Whitefield,Pizza,4.6,1397,Yes,No,1000,Quick Bites
+704,Royal Biryani 704,Indiranagar,Pizza,2.6,1578,Yes,No,800,Fine Dining
+705,Urban Tadka 705,Whitefield,Desserts,2.7,1798,Yes,Yes,200,Cafe
+706,Spice Garden 706,MG Road,Italian,3.7,263,No,No,600,Fine Dining
+707,Spice Garden 707,BTM,Biryani,2.6,180,No,Yes,300,Fine Dining
+708,Dragon Kitchen 708,Indiranagar,Cafe,3.1,300,Yes,Yes,500,Casual Dining
+709,Pizza House 709,MG Road,North Indian,3.1,539,Yes,Yes,800,Casual Dining
+710,Cafe Delight 710,Koramangala,Desserts,4.0,2425,Yes,Yes,200,Fine Dining
+711,Taste Hub 711,MG Road,Italian,2.7,835,No,No,1000,Fine Dining
+712,The Food Studio 712,Koramangala,Cafe,3.9,1322,Yes,Yes,600,Cafe
+713,The Food Studio 713,Koramangala,South Indian,3.2,1705,Yes,No,600,Cafe
+714,Pizza House 714,Jayanagar,Cafe,2.6,414,No,Yes,200,Fine Dining
+715,Urban Tadka 715,BTM,North Indian,2.9,370,No,No,800,Fine Dining
+716,Food Junction 716,Jayanagar,Chinese,4.1,2147,No,No,300,Cafe
+717,Taste Hub 717,BTM,Cafe,3.0,2052,Yes,No,400,Fine Dining
+718,Spice Garden 718,JP Nagar,Italian,3.0,2176,Yes,No,1000,Cafe
+719,Pizza House 719,Jayanagar,Continental,2.6,466,Yes,No,500,Cafe
+720,Food Junction 720,BTM,North Indian,4.1,1172,Yes,No,400,Quick Bites
+721,Taste Hub 721,Electronic City,North Indian,2.8,219,Yes,Yes,1000,Casual Dining
+722,Pizza House 722,JP Nagar,South Indian,2.7,968,No,No,500,Cafe
+723,The Food Studio 723,Jayanagar,South Indian,3.3,406,Yes,No,1000,Cafe
+724,Green Bowl 724,Jayanagar,South Indian,3.7,1989,Yes,No,300,Cafe
+725,Taste Hub 725,Electronic City,Chinese,3.5,563,No,Yes,800,Quick Bites
+726,Cafe Delight 726,Jayanagar,Biryani,2.8,2334,Yes,No,300,Casual Dining
+727,Pizza House 727,Electronic City,Fast Food,2.9,1412,Yes,No,600,Cafe
+728,Taste Hub 728,Indiranagar,Cafe,4.9,945,Yes,No,1000,Fine Dining
+729,Royal Biryani 729,MG Road,Desserts,4.6,1148,Yes,No,800,Cafe
+730,Royal Biryani 730,Whitefield,Fast Food,3.9,2428,Yes,Yes,500,Casual Dining
+731,Spice Garden 731,Electronic City,Pizza,2.6,2180,No,No,1000,Casual Dining
+732,Pizza House 732,Electronic City,Italian,2.7,55,No,Yes,300,Quick Bites
+733,Cafe Delight 733,Jayanagar,South Indian,2.5,1253,Yes,No,1000,Casual Dining
+734,Pizza House 734,Electronic City,Chinese,4.7,1665,Yes,No,800,Fine Dining
+735,Spice Garden 735,Koramangala,Fast Food,4.7,1368,Yes,No,500,Quick Bites
+736,Taste Hub 736,JP Nagar,Cafe,4.5,336,No,Yes,600,Quick Bites
+737,Spice Garden 737,Koramangala,Fast Food,3.4,172,No,No,300,Casual Dining
+738,Dragon Kitchen 738,Jayanagar,Chinese,5.0,982,Yes,No,800,Cafe
+739,Royal Biryani 739,Whitefield,Biryani,4.7,2067,No,No,200,Casual Dining
+740,The Food Studio 740,Whitefield,Desserts,3.7,2162,Yes,No,800,Quick Bites
+741,Pizza House 741,MG Road,Biryani,4.5,273,Yes,No,200,Casual Dining
+742,Green Bowl 742,Indiranagar,Continental,4.9,320,Yes,Yes,400,Casual Dining
+743,Food Junction 743,Electronic City,Chinese,4.7,2137,Yes,No,500,Cafe
+744,Pizza House 744,Whitefield,Fast Food,3.6,92,No,Yes,200,Casual Dining
+745,Royal Biryani 745,JP Nagar,Biryani,3.5,1409,No,No,600,Fine Dining
+746,Pizza House 746,HSR Layout,Cafe,2.8,1260,Yes,No,300,Fine Dining
+747,The Food Studio 747,HSR Layout,North Indian,2.9,1169,No,Yes,600,Cafe
+748,Dragon Kitchen 748,HSR Layout,Chinese,4.9,633,Yes,Yes,200,Casual Dining
+749,The Food Studio 749,MG Road,Chinese,3.6,1519,Yes,Yes,600,Casual Dining
+750,The Food Studio 750,Whitefield,Chinese,3.4,2216,Yes,No,200,Casual Dining
+751,Green Bowl 751,Electronic City,Chinese,4.9,1316,Yes,Yes,800,Quick Bites
+752,Cafe Delight 752,Electronic City,Continental,4.9,2354,Yes,No,400,Casual Dining
+753,Pizza House 753,BTM,Chinese,4.2,483,No,Yes,500,Cafe
+754,Pizza House 754,Whitefield,South Indian,3.3,2495,Yes,Yes,1000,Quick Bites
+755,Royal Biryani 755,BTM,South Indian,3.8,1829,Yes,No,300,Fine Dining
+756,The Food Studio 756,MG Road,Cafe,3.8,234,No,No,300,Fine Dining
+757,The Food Studio 757,Marathahalli,Biryani,2.5,1417,No,No,500,Casual Dining
+758,Royal Biryani 758,Electronic City,Fast Food,4.5,1187,Yes,No,800,Fine Dining
+759,Food Junction 759,MG Road,Cafe,2.7,856,No,No,1000,Quick Bites
+760,Urban Tadka 760,MG Road,Fast Food,2.7,1682,No,No,300,Fine Dining
+761,Taste Hub 761,Indiranagar,Italian,3.0,1568,No,No,200,Quick Bites
+762,Taste Hub 762,HSR Layout,Desserts,3.9,1903,Yes,Yes,1000,Casual Dining
+763,Food Junction 763,HSR Layout,Continental,4.9,1940,Yes,No,500,Cafe
+764,Pizza House 764,Jayanagar,North Indian,2.8,1140,No,Yes,600,Quick Bites
+765,Taste Hub 765,Electronic City,Cafe,3.6,1061,No,Yes,400,Casual Dining
+766,Cafe Delight 766,Indiranagar,Cafe,2.6,1314,No,Yes,400,Cafe
+767,Spice Garden 767,HSR Layout,Biryani,3.5,1463,Yes,No,400,Casual Dining
+768,Dragon Kitchen 768,Jayanagar,Chinese,4.4,2457,Yes,No,1000,Quick Bites
+769,Cafe Delight 769,HSR Layout,Biryani,2.7,2380,No,Yes,200,Cafe
+770,Dragon Kitchen 770,HSR Layout,Biryani,4.4,1692,No,Yes,200,Cafe
+771,Food Junction 771,JP Nagar,Italian,4.6,2293,Yes,No,500,Casual Dining
+772,Urban Tadka 772,Indiranagar,North Indian,3.7,1281,No,Yes,1000,Fine Dining
+773,Taste Hub 773,JP Nagar,Biryani,2.9,1252,Yes,Yes,300,Cafe
+774,Food Junction 774,Jayanagar,Continental,2.8,538,Yes,No,800,Casual Dining
+775,Urban Tadka 775,BTM,Desserts,4.4,179,Yes,Yes,200,Casual Dining
+776,Pizza House 776,Koramangala,Continental,2.6,1240,Yes,Yes,1000,Casual Dining
+777,Taste Hub 777,Jayanagar,Cafe,4.8,761,No,Yes,200,Cafe
+778,Cafe Delight 778,MG Road,Biryani,3.4,2055,Yes,Yes,200,Casual Dining
+779,Dragon Kitchen 779,Jayanagar,Italian,4.9,708,Yes,Yes,300,Fine Dining
+780,The Food Studio 780,MG Road,Chinese,3.6,444,Yes,No,500,Fine Dining
+781,Royal Biryani 781,JP Nagar,Italian,3.5,1292,Yes,No,200,Cafe
+782,Pizza House 782,Whitefield,Continental,3.9,171,Yes,No,500,Casual Dining
+783,Green Bowl 783,HSR Layout,Desserts,4.0,1282,No,Yes,600,Fine Dining
+784,Cafe Delight 784,Marathahalli,Italian,4.6,1953,No,Yes,200,Fine Dining
+785,Urban Tadka 785,Marathahalli,Desserts,3.8,353,Yes,Yes,500,Fine Dining
+786,Taste Hub 786,Koramangala,Chinese,2.7,820,No,Yes,600,Fine Dining
+787,Urban Tadka 787,Jayanagar,Fast Food,4.3,1145,No,No,400,Fine Dining
+788,Taste Hub 788,Marathahalli,Desserts,3.8,608,No,Yes,200,Quick Bites
+789,Pizza House 789,Electronic City,Italian,4.1,556,Yes,Yes,800,Casual Dining
+790,Urban Tadka 790,Electronic City,North Indian,4.9,1572,No,Yes,400,Casual Dining
+791,Urban Tadka 791,JP Nagar,Desserts,4.5,832,No,No,500,Quick Bites
+792,Dragon Kitchen 792,Whitefield,Pizza,3.9,134,No,Yes,500,Fine Dining
+793,The Food Studio 793,Marathahalli,Desserts,3.6,139,Yes,No,800,Cafe
+794,Pizza House 794,Marathahalli,Chinese,3.3,1598,No,Yes,600,Fine Dining
+795,Dragon Kitchen 795,JP Nagar,Cafe,3.7,2307,Yes,Yes,500,Quick Bites
+796,Pizza House 796,MG Road,Fast Food,4.0,1449,No,No,200,Casual Dining
+797,Taste Hub 797,BTM,Chinese,4.6,1433,Yes,No,500,Casual Dining
+798,Green Bowl 798,Whitefield,Biryani,3.5,236,Yes,Yes,300,Quick Bites
+799,Taste Hub 799,Koramangala,South Indian,4.7,473,No,Yes,200,Quick Bites
+800,Spice Garden 800,Electronic City,Fast Food,3.9,1730,No,Yes,800,Fine Dining
+801,Taste Hub 801,BTM,Biryani,3.4,1603,No,Yes,1000,Fine Dining
+802,Urban Tadka 802,Jayanagar,Biryani,3.7,1395,Yes,No,400,Fine Dining
+803,Royal Biryani 803,Electronic City,South Indian,4.6,2199,Yes,No,400,Casual Dining
+804,Cafe Delight 804,MG Road,Fast Food,4.5,381,Yes,No,400,Casual Dining
+805,Taste Hub 805,JP Nagar,Desserts,3.6,1427,Yes,No,600,Quick Bites
+806,Green Bowl 806,JP Nagar,Biryani,3.0,1652,No,No,800,Cafe
+807,Spice Garden 807,JP Nagar,Chinese,3.9,877,No,No,800,Fine Dining
+808,Taste Hub 808,BTM,Pizza,3.0,1899,Yes,Yes,300,Quick Bites
+809,Green Bowl 809,Marathahalli,Biryani,4.7,268,Yes,No,400,Quick Bites
+810,Food Junction 810,HSR Layout,Cafe,3.1,981,Yes,Yes,300,Casual Dining
+811,Royal Biryani 811,HSR Layout,Desserts,3.7,1791,No,Yes,300,Cafe
+812,Cafe Delight 812,Indiranagar,North Indian,3.1,1142,Yes,Yes,800,Fine Dining
+813,Spice Garden 813,BTM,South Indian,3.3,1225,Yes,No,400,Casual Dining
+814,Green Bowl 814,Indiranagar,Italian,2.8,2054,Yes,No,500,Casual Dining
+815,Royal Biryani 815,MG Road,South Indian,4.4,1288,No,No,1000,Cafe
+816,Green Bowl 816,Jayanagar,Chinese,2.8,881,No,No,500,Quick Bites
+817,Taste Hub 817,BTM,Desserts,3.8,467,No,No,500,Cafe
+818,Cafe Delight 818,Indiranagar,Biryani,3.7,1511,No,Yes,800,Casual Dining
+819,Spice Garden 819,Jayanagar,Continental,3.9,1271,No,Yes,600,Cafe
+820,Pizza House 820,Marathahalli,North Indian,4.8,1614,No,No,200,Cafe
+821,Cafe Delight 821,Jayanagar,Chinese,4.8,1304,No,Yes,400,Casual Dining
+822,Pizza House 822,Electronic City,Fast Food,4.8,1367,No,Yes,1000,Cafe
+823,Cafe Delight 823,JP Nagar,South Indian,3.4,2471,No,No,800,Casual Dining
+824,Spice Garden 824,Indiranagar,Desserts,4.5,562,Yes,No,300,Quick Bites
+825,The Food Studio 825,MG Road,South Indian,2.8,1027,Yes,No,1000,Quick Bites
+826,Pizza House 826,Electronic City,Chinese,3.2,2434,No,No,300,Casual Dining
+827,Green Bowl 827,Whitefield,Chinese,3.5,1550,Yes,Yes,200,Cafe
+828,Urban Tadka 828,Electronic City,Italian,3.2,696,Yes,No,600,Fine Dining
+829,Taste Hub 829,HSR Layout,Chinese,2.7,1512,Yes,Yes,200,Fine Dining
+830,Pizza House 830,Electronic City,South Indian,3.1,837,Yes,No,400,Fine Dining
+831,Green Bowl 831,Indiranagar,Fast Food,4.6,2462,Yes,No,800,Cafe
+832,Green Bowl 832,Indiranagar,Fast Food,4.5,122,No,No,300,Fine Dining
+833,Royal Biryani 833,Whitefield,Cafe,4.2,1881,Yes,Yes,500,Cafe
+834,The Food Studio 834,Marathahalli,Italian,4.3,1738,No,Yes,200,Casual Dining
+835,Spice Garden 835,Whitefield,Italian,3.7,1456,Yes,Yes,400,Fine Dining
+836,Cafe Delight 836,Marathahalli,Biryani,2.8,2296,Yes,Yes,400,Cafe
+837,Dragon Kitchen 837,Electronic City,Biryani,4.7,545,Yes,No,800,Fine Dining
+838,Food Junction 838,HSR Layout,South Indian,3.3,528,No,No,800,Quick Bites
+839,Green Bowl 839,HSR Layout,Continental,4.0,1085,No,No,300,Quick Bites
+840,Pizza House 840,Indiranagar,Pizza,4.6,1807,Yes,Yes,300,Casual Dining
+841,Royal Biryani 841,Indiranagar,North Indian,3.7,674,No,No,200,Fine Dining
+842,Spice Garden 842,Electronic City,Biryani,5.0,2302,No,No,500,Casual Dining
+843,Food Junction 843,Koramangala,Biryani,2.7,1168,Yes,Yes,800,Quick Bites
+844,Taste Hub 844,MG Road,Italian,4.0,21,Yes,No,200,Cafe
+845,Pizza House 845,Koramangala,Biryani,2.6,504,No,No,600,Casual Dining
+846,The Food Studio 846,Indiranagar,North Indian,2.7,1970,No,No,600,Casual Dining
+847,The Food Studio 847,BTM,Cafe,4.9,1335,Yes,Yes,1000,Casual Dining
+848,Cafe Delight 848,Whitefield,North Indian,4.4,2246,No,Yes,500,Quick Bites
+849,Food Junction 849,Jayanagar,Fast Food,2.7,857,Yes,No,1000,Fine Dining
+850,Cafe Delight 850,Indiranagar,South Indian,3.2,1775,No,Yes,400,Casual Dining
+851,The Food Studio 851,JP Nagar,Italian,3.7,1594,No,No,600,Fine Dining
+852,Urban Tadka 852,Marathahalli,Biryani,4.0,1783,No,Yes,200,Quick Bites
+853,Pizza House 853,Jayanagar,Chinese,4.8,2164,Yes,No,500,Fine Dining
+854,Urban Tadka 854,Electronic City,Continental,2.9,528,No,Yes,600,Fine Dining
+855,Cafe Delight 855,MG Road,North Indian,3.9,189,Yes,No,500,Casual Dining
+856,Pizza House 856,MG Road,Continental,3.4,2403,Yes,Yes,200,Fine Dining
+857,Food Junction 857,Indiranagar,Fast Food,2.6,1709,No,No,600,Fine Dining
+858,Pizza House 858,MG Road,Continental,3.4,771,Yes,Yes,200,Quick Bites
+859,Urban Tadka 859,Marathahalli,Pizza,2.5,1622,Yes,Yes,300,Fine Dining
+860,Pizza House 860,Marathahalli,Cafe,4.3,1245,No,No,1000,Quick Bites
+861,Urban Tadka 861,Indiranagar,Chinese,2.5,463,Yes,Yes,1000,Casual Dining
+862,Royal Biryani 862,Electronic City,Chinese,4.1,1789,Yes,Yes,400,Fine Dining
+863,Food Junction 863,Electronic City,Fast Food,2.6,685,Yes,No,500,Fine Dining
+864,Spice Garden 864,Electronic City,Cafe,3.1,1212,No,Yes,400,Casual Dining
+865,Urban Tadka 865,Marathahalli,Fast Food,4.6,2375,No,Yes,500,Fine Dining
+866,Pizza House 866,JP Nagar,Cafe,4.3,2003,Yes,Yes,600,Casual Dining
+867,Green Bowl 867,MG Road,Biryani,3.9,1102,No,No,200,Fine Dining
+868,Taste Hub 868,Whitefield,Desserts,4.2,90,Yes,No,800,Cafe
+869,Pizza House 869,Whitefield,Desserts,3.1,904,No,No,300,Quick Bites
+870,Green Bowl 870,Marathahalli,Biryani,4.5,668,Yes,No,800,Casual Dining
+871,Pizza House 871,Indiranagar,Chinese,3.0,2486,No,Yes,1000,Fine Dining
+872,Pizza House 872,HSR Layout,Italian,3.0,197,Yes,No,400,Quick Bites
+873,Food Junction 873,Indiranagar,Pizza,2.6,265,No,No,200,Cafe
+874,Urban Tadka 874,JP Nagar,Italian,3.7,1398,No,Yes,1000,Quick Bites
+875,Food Junction 875,JP Nagar,Cafe,4.2,211,No,No,1000,Casual Dining
+876,Urban Tadka 876,MG Road,Cafe,4.5,422,Yes,Yes,300,Casual Dining
+877,Royal Biryani 877,Whitefield,Chinese,4.3,1813,No,Yes,300,Quick Bites
+878,The Food Studio 878,Indiranagar,South Indian,4.6,1803,No,Yes,300,Fine Dining
+879,The Food Studio 879,HSR Layout,Pizza,2.9,1094,No,No,400,Cafe
+880,Food Junction 880,JP Nagar,Fast Food,4.5,570,No,No,500,Fine Dining
+881,Dragon Kitchen 881,Whitefield,North Indian,3.6,45,Yes,Yes,400,Quick Bites
+882,Green Bowl 882,Indiranagar,Fast Food,2.7,156,Yes,Yes,800,Quick Bites
+883,Green Bowl 883,Marathahalli,Pizza,4.7,1289,No,Yes,1000,Quick Bites
+884,Dragon Kitchen 884,MG Road,Chinese,4.3,1832,Yes,No,800,Quick Bites
+885,Green Bowl 885,Jayanagar,Continental,2.7,2206,No,No,800,Cafe
+886,Dragon Kitchen 886,JP Nagar,Continental,3.0,2100,No,No,1000,Cafe
+887,Spice Garden 887,BTM,Pizza,4.0,993,No,No,600,Casual Dining
+888,Spice Garden 888,Whitefield,Continental,4.1,1456,Yes,Yes,1000,Casual Dining
+889,Pizza House 889,HSR Layout,Cafe,4.3,1861,No,Yes,1000,Cafe
+890,The Food Studio 890,HSR Layout,Continental,4.2,2351,Yes,No,600,Cafe
+891,Urban Tadka 891,Whitefield,Pizza,4.0,1484,No,Yes,300,Fine Dining
+892,Green Bowl 892,Koramangala,South Indian,2.7,537,No,Yes,500,Casual Dining
+893,The Food Studio 893,JP Nagar,Fast Food,4.0,2130,No,No,600,Fine Dining
+894,Green Bowl 894,Electronic City,Desserts,4.3,1712,Yes,Yes,600,Cafe
+895,Pizza House 895,Electronic City,Chinese,4.9,2107,Yes,Yes,500,Fine Dining
+896,Spice Garden 896,Indiranagar,Pizza,3.4,491,No,Yes,200,Quick Bites
+897,Taste Hub 897,HSR Layout,North Indian,3.8,487,No,No,400,Quick Bites
+898,Cafe Delight 898,Electronic City,North Indian,4.5,587,No,Yes,400,Quick Bites
+899,Royal Biryani 899,Indiranagar,Desserts,2.5,2247,No,Yes,1000,Casual Dining
+900,Green Bowl 900,Electronic City,Cafe,3.3,1857,No,No,500,Cafe
+901,Food Junction 901,JP Nagar,Desserts,4.4,1844,Yes,No,200,Fine Dining
+902,Green Bowl 902,Jayanagar,Fast Food,3.3,192,No,No,800,Casual Dining
+903,Food Junction 903,BTM,Cafe,4.1,1270,Yes,Yes,300,Casual Dining
+904,Taste Hub 904,JP Nagar,Italian,4.4,2063,Yes,Yes,800,Cafe
+905,Spice Garden 905,HSR Layout,Italian,3.1,2378,No,Yes,1000,Quick Bites
+906,Green Bowl 906,MG Road,North Indian,3.7,100,No,No,300,Fine Dining
+907,Spice Garden 907,JP Nagar,Biryani,3.5,377,Yes,Yes,600,Cafe
+908,Cafe Delight 908,Indiranagar,Chinese,3.1,372,Yes,No,500,Cafe
+909,Spice Garden 909,MG Road,Biryani,3.0,244,No,No,200,Quick Bites
+910,Food Junction 910,Marathahalli,Biryani,3.1,500,Yes,Yes,300,Cafe
+911,Pizza House 911,JP Nagar,Pizza,3.5,476,No,Yes,400,Fine Dining
+912,Dragon Kitchen 912,Marathahalli,South Indian,3.7,1674,Yes,Yes,400,Casual Dining
+913,Royal Biryani 913,JP Nagar,Chinese,3.3,1671,No,Yes,1000,Cafe
+914,Food Junction 914,Whitefield,Pizza,5.0,1009,No,No,200,Casual Dining
+915,Pizza House 915,MG Road,Continental,4.1,690,Yes,Yes,500,Quick Bites
+916,Taste Hub 916,HSR Layout,Fast Food,5.0,876,No,Yes,300,Casual Dining
+917,Cafe Delight 917,Koramangala,Fast Food,4.2,577,No,No,300,Quick Bites
+918,The Food Studio 918,HSR Layout,Desserts,3.2,1322,No,Yes,500,Quick Bites
+919,Spice Garden 919,Indiranagar,North Indian,4.0,22,Yes,Yes,500,Fine Dining
+920,Green Bowl 920,JP Nagar,South Indian,4.5,322,Yes,No,800,Casual Dining
+921,The Food Studio 921,Marathahalli,Cafe,3.4,730,Yes,Yes,500,Quick Bites
+922,Royal Biryani 922,Electronic City,North Indian,3.1,86,No,No,300,Casual Dining
+923,Taste Hub 923,HSR Layout,Italian,3.1,2027,No,Yes,400,Fine Dining
+924,Taste Hub 924,Jayanagar,North Indian,3.0,1627,Yes,No,600,Fine Dining
+925,Food Junction 925,JP Nagar,Italian,4.1,2322,Yes,Yes,600,Cafe
+926,Urban Tadka 926,Indiranagar,Continental,4.8,938,No,Yes,1000,Casual Dining
+927,Dragon Kitchen 927,MG Road,Continental,4.2,1864,Yes,No,800,Casual Dining
+928,The Food Studio 928,Marathahalli,Fast Food,3.2,2127,No,No,400,Casual Dining
+929,Royal Biryani 929,BTM,Continental,4.8,2185,No,No,200,Fine Dining
+930,Royal Biryani 930,Whitefield,South Indian,4.7,108,Yes,No,200,Cafe
+931,Royal Biryani 931,Indiranagar,Biryani,3.3,401,Yes,No,500,Casual Dining
+932,Taste Hub 932,Whitefield,Continental,3.1,1944,Yes,No,1000,Casual Dining
+933,The Food Studio 933,JP Nagar,Italian,4.9,2462,No,Yes,800,Fine Dining
+934,Taste Hub 934,Koramangala,South Indian,4.9,141,No,No,1000,Casual Dining
+935,Food Junction 935,BTM,Desserts,2.6,1773,Yes,Yes,800,Casual Dining
+936,Dragon Kitchen 936,BTM,Continental,4.6,1650,Yes,No,300,Casual Dining
+937,Pizza House 937,Marathahalli,Desserts,4.5,419,No,Yes,500,Quick Bites
+938,Taste Hub 938,Jayanagar,South Indian,2.8,2442,Yes,Yes,600,Cafe
+939,Dragon Kitchen 939,HSR Layout,Biryani,3.6,1826,Yes,Yes,300,Casual Dining
+940,Spice Garden 940,Indiranagar,Continental,4.0,2106,No,No,600,Cafe
+941,Food Junction 941,Electronic City,Continental,4.0,1197,No,Yes,600,Cafe
+942,Spice Garden 942,Jayanagar,Pizza,4.5,2296,Yes,No,400,Cafe
+943,Royal Biryani 943,Jayanagar,South Indian,3.4,1953,No,No,1000,Quick Bites
+944,Taste Hub 944,HSR Layout,Fast Food,3.3,434,No,Yes,500,Cafe
+945,Spice Garden 945,Jayanagar,Italian,3.7,878,Yes,No,800,Quick Bites
+946,Green Bowl 946,Jayanagar,Fast Food,3.0,32,No,Yes,200,Quick Bites
+947,Spice Garden 947,JP Nagar,South Indian,2.9,1808,Yes,No,200,Casual Dining
+948,Royal Biryani 948,Jayanagar,Continental,2.9,1078,Yes,No,1000,Cafe
+949,Food Junction 949,Jayanagar,North Indian,2.9,1077,Yes,Yes,1000,Cafe
+950,Green Bowl 950,Koramangala,Biryani,4.8,1254,No,Yes,400,Quick Bites
+951,Food Junction 951,JP Nagar,Cafe,4.7,272,Yes,Yes,300,Cafe
+952,Royal Biryani 952,JP Nagar,Fast Food,4.2,1307,No,Yes,200,Cafe
+953,Dragon Kitchen 953,HSR Layout,Chinese,3.3,223,No,Yes,1000,Fine Dining
+954,Royal Biryani 954,Koramangala,Desserts,4.5,270,Yes,No,1000,Quick Bites
+955,Pizza House 955,JP Nagar,Desserts,2.9,1536,No,No,500,Quick Bites
+956,Taste Hub 956,Marathahalli,Cafe,4.1,853,Yes,Yes,500,Cafe
+957,Green Bowl 957,Jayanagar,Continental,3.6,1549,Yes,No,400,Casual Dining
+958,Food Junction 958,Koramangala,Continental,3.6,1445,Yes,Yes,500,Quick Bites
+959,Green Bowl 959,Electronic City,Desserts,3.6,1510,No,No,400,Fine Dining
+960,Spice Garden 960,Indiranagar,Desserts,3.1,315,No,Yes,400,Casual Dining
+961,Cafe Delight 961,Jayanagar,South Indian,2.8,1480,Yes,Yes,400,Cafe
+962,The Food Studio 962,HSR Layout,Continental,4.4,1129,Yes,Yes,1000,Quick Bites
+963,Spice Garden 963,HSR Layout,Continental,4.6,1659,No,Yes,500,Cafe
+964,Green Bowl 964,Jayanagar,Italian,4.3,864,No,Yes,600,Fine Dining
+965,Pizza House 965,Whitefield,South Indian,3.3,774,No,No,300,Fine Dining
+966,Pizza House 966,JP Nagar,North Indian,3.4,2370,Yes,No,800,Casual Dining
+967,Pizza House 967,Whitefield,Biryani,3.1,1748,No,No,400,Casual Dining
+968,Taste Hub 968,BTM,Chinese,2.9,1357,No,No,300,Fine Dining
+969,Urban Tadka 969,JP Nagar,Fast Food,3.0,449,No,No,800,Quick Bites
+970,Urban Tadka 970,Indiranagar,South Indian,4.2,732,Yes,No,200,Cafe
+971,Royal Biryani 971,Koramangala,Fast Food,3.2,959,No,Yes,500,Casual Dining
+972,The Food Studio 972,JP Nagar,North Indian,2.9,1687,No,Yes,200,Cafe
+973,Dragon Kitchen 973,Marathahalli,Desserts,4.4,1598,Yes,Yes,1000,Cafe
+974,Cafe Delight 974,Marathahalli,Desserts,2.9,2360,No,Yes,600,Fine Dining
+975,Cafe Delight 975,Jayanagar,North Indian,5.0,1830,Yes,No,600,Cafe
+976,Dragon Kitchen 976,Whitefield,Cafe,4.7,1889,No,Yes,800,Casual Dining
+977,Cafe Delight 977,Electronic City,Biryani,4.3,1223,No,Yes,500,Cafe
+978,Food Junction 978,MG Road,Fast Food,3.6,756,Yes,No,800,Casual Dining
+979,Royal Biryani 979,Indiranagar,Continental,4.7,2207,No,Yes,800,Cafe
+980,Pizza House 980,Marathahalli,Pizza,2.8,1515,Yes,Yes,600,Quick Bites
+981,Green Bowl 981,Electronic City,Chinese,3.1,2077,Yes,No,200,Casual Dining
+982,Pizza House 982,Marathahalli,Biryani,4.4,801,No,Yes,200,Quick Bites
+983,Urban Tadka 983,Indiranagar,Biryani,4.2,1906,No,No,200,Casual Dining
+984,Dragon Kitchen 984,Jayanagar,Desserts,2.9,1148,Yes,Yes,1000,Casual Dining
+985,Taste Hub 985,Koramangala,Chinese,3.2,2194,No,Yes,200,Casual Dining
+986,Cafe Delight 986,Indiranagar,Desserts,3.4,892,Yes,Yes,500,Casual Dining
+987,Dragon Kitchen 987,Koramangala,Fast Food,4.2,1823,Yes,Yes,200,Fine Dining
+988,Royal Biryani 988,Jayanagar,Biryani,4.8,824,Yes,Yes,500,Casual Dining
+989,Spice Garden 989,Whitefield,Italian,4.2,263,Yes,Yes,1000,Cafe
+990,Food Junction 990,BTM,Fast Food,3.8,1344,No,Yes,600,Cafe
+991,Dragon Kitchen 991,Marathahalli,Fast Food,2.8,880,Yes,No,400,Cafe
+992,Spice Garden 992,Marathahalli,Biryani,2.5,876,No,Yes,200,Quick Bites
+993,Taste Hub 993,Whitefield,North Indian,2.7,900,No,No,1000,Fine Dining
+994,Urban Tadka 994,JP Nagar,Cafe,2.9,393,No,No,800,Cafe
+995,The Food Studio 995,Indiranagar,Biryani,4.9,1979,Yes,No,200,Fine Dining
+996,Green Bowl 996,JP Nagar,Italian,3.8,59,Yes,Yes,600,Casual Dining
+997,Cafe Delight 997,Jayanagar,Fast Food,4.4,330,Yes,Yes,400,Fine Dining
+998,Cafe Delight 998,Jayanagar,Chinese,3.4,160,Yes,No,800,Quick Bites
+999,Food Junction 999,HSR Layout,Biryani,4.1,167,No,No,1000,Casual Dining
+1000,Royal Biryani 1000,Whitefield,Biryani,3.1,2214,Yes,Yes,1000,Cafe
+1001,Taste Hub 1001,Marathahalli,Pizza,3.3,1816,Yes,Yes,1000,Fine Dining
+1002,Urban Tadka 1002,Jayanagar,North Indian,4.1,584,Yes,Yes,200,Cafe
+1003,Taste Hub 1003,JP Nagar,Italian,3.1,325,No,No,400,Cafe
+1004,Royal Biryani 1004,Jayanagar,Fast Food,2.9,1024,No,No,600,Fine Dining
+1005,Royal Biryani 1005,HSR Layout,Desserts,2.7,1477,No,No,300,Fine Dining
+1006,Pizza House 1006,Marathahalli,Pizza,4.0,1780,Yes,No,200,Fine Dining
+1007,Green Bowl 1007,Koramangala,Continental,4.0,630,Yes,No,500,Fine Dining
+1008,Cafe Delight 1008,Electronic City,Continental,3.4,2487,No,Yes,400,Cafe
+1009,Pizza House 1009,Jayanagar,Chinese,4.8,22,Yes,No,500,Fine Dining
+1010,Green Bowl 1010,Marathahalli,Biryani,3.5,1265,Yes,No,200,Casual Dining
+1011,Green Bowl 1011,MG Road,Chinese,3.0,1792,No,No,600,Fine Dining
+1012,The Food Studio 1012,BTM,Fast Food,4.8,1015,Yes,No,200,Quick Bites
+1013,Spice Garden 1013,Indiranagar,Continental,4.0,608,No,Yes,600,Cafe
+1014,Spice Garden 1014,Koramangala,South Indian,4.1,1579,No,Yes,600,Cafe
+1015,Green Bowl 1015,Indiranagar,Fast Food,3.1,1242,No,No,800,Fine Dining
+1016,Urban Tadka 1016,Koramangala,Cafe,4.4,1415,Yes,No,800,Cafe
+1017,Green Bowl 1017,HSR Layout,North Indian,5.0,2019,Yes,Yes,200,Fine Dining
+1018,Dragon Kitchen 1018,Marathahalli,Continental,4.3,703,Yes,No,300,Cafe
+1019,Royal Biryani 1019,Electronic City,Chinese,3.8,456,No,Yes,300,Cafe
+1020,Spice Garden 1020,Indiranagar,Italian,3.1,1679,No,Yes,1000,Cafe
+1021,Urban Tadka 1021,HSR Layout,South Indian,3.4,1138,Yes,No,200,Cafe
+1022,Pizza House 1022,Electronic City,South Indian,2.5,1094,Yes,Yes,200,Cafe
+1023,Dragon Kitchen 1023,BTM,Fast Food,4.0,1093,No,No,1000,Quick Bites
+1024,Taste Hub 1024,Marathahalli,Biryani,3.4,1410,No,Yes,400,Fine Dining
+1025,Green Bowl 1025,MG Road,North Indian,4.9,1357,Yes,Yes,500,Fine Dining
+1026,Food Junction 1026,BTM,Cafe,2.8,2178,No,Yes,400,Fine Dining
+1027,Taste Hub 1027,Electronic City,Pizza,3.5,774,Yes,No,200,Quick Bites
+1028,Spice Garden 1028,Whitefield,Desserts,3.1,1989,No,Yes,400,Fine Dining
+1029,Pizza House 1029,Koramangala,Fast Food,3.2,804,Yes,Yes,300,Fine Dining
+1030,Urban Tadka 1030,HSR Layout,Pizza,5.0,1917,Yes,No,200,Fine Dining
+1031,Dragon Kitchen 1031,Jayanagar,Italian,3.0,371,Yes,No,800,Casual Dining
+1032,Food Junction 1032,Whitefield,Fast Food,4.4,907,No,No,800,Casual Dining
+1033,Food Junction 1033,JP Nagar,Desserts,2.7,1368,Yes,Yes,800,Quick Bites
+1034,Green Bowl 1034,Marathahalli,Pizza,4.9,1794,Yes,Yes,400,Casual Dining
+1035,Cafe Delight 1035,Koramangala,South Indian,2.7,2430,Yes,Yes,600,Quick Bites
+1036,Food Junction 1036,Whitefield,Fast Food,3.9,11,No,Yes,600,Cafe
+1037,Green Bowl 1037,Marathahalli,Biryani,4.4,522,Yes,Yes,500,Casual Dining
+1038,Dragon Kitchen 1038,Electronic City,Biryani,2.9,1220,Yes,No,800,Fine Dining
+1039,Food Junction 1039,MG Road,Continental,2.9,145,No,No,600,Casual Dining
+1040,Cafe Delight 1040,MG Road,Desserts,4.1,888,No,No,800,Fine Dining
+1041,Spice Garden 1041,Whitefield,Chinese,4.6,867,Yes,Yes,1000,Cafe
+1042,Pizza House 1042,Marathahalli,Continental,5.0,657,Yes,No,400,Fine Dining
+1043,Pizza House 1043,Whitefield,Fast Food,3.5,2167,No,No,800,Cafe
+1044,Dragon Kitchen 1044,Marathahalli,South Indian,2.8,2382,Yes,No,500,Cafe
+1045,Taste Hub 1045,Indiranagar,Desserts,4.2,1197,Yes,Yes,300,Cafe
+1046,Spice Garden 1046,Whitefield,Cafe,2.8,609,No,No,800,Cafe
+1047,Spice Garden 1047,Koramangala,Biryani,4.9,740,Yes,Yes,600,Quick Bites
+1048,Taste Hub 1048,Marathahalli,Chinese,4.1,1659,Yes,Yes,200,Cafe
+1049,Green Bowl 1049,Electronic City,Continental,4.2,711,No,Yes,1000,Fine Dining
+1050,Green Bowl 1050,HSR Layout,Desserts,3.4,496,Yes,Yes,200,Fine Dining
+1051,Dragon Kitchen 1051,Jayanagar,North Indian,4.0,2350,No,No,800,Casual Dining
+1052,Taste Hub 1052,Indiranagar,Fast Food,3.7,1781,No,Yes,200,Quick Bites
+1053,Urban Tadka 1053,JP Nagar,Chinese,3.5,85,No,No,200,Casual Dining
+1054,Royal Biryani 1054,Koramangala,Chinese,4.7,742,Yes,No,1000,Quick Bites
+1055,Urban Tadka 1055,BTM,Chinese,3.9,665,Yes,No,1000,Casual Dining
+1056,Urban Tadka 1056,Koramangala,Pizza,3.2,2234,Yes,No,800,Casual Dining
+1057,Royal Biryani 1057,HSR Layout,North Indian,4.9,2132,No,No,300,Fine Dining
+1058,The Food Studio 1058,JP Nagar,Biryani,4.0,2096,Yes,Yes,800,Casual Dining
+1059,Royal Biryani 1059,BTM,Italian,2.9,886,Yes,Yes,600,Quick Bites
+1060,Cafe Delight 1060,Indiranagar,Cafe,3.6,2257,No,No,500,Cafe
+1061,Green Bowl 1061,Electronic City,South Indian,4.9,1747,Yes,Yes,200,Quick Bites
+1062,Royal Biryani 1062,Whitefield,Cafe,4.1,2099,Yes,No,1000,Cafe
+1063,The Food Studio 1063,Marathahalli,Fast Food,2.6,2477,Yes,Yes,400,Casual Dining
+1064,Dragon Kitchen 1064,Koramangala,Pizza,3.5,1354,Yes,No,400,Quick Bites
+1065,Food Junction 1065,Jayanagar,Continental,2.5,1549,Yes,No,200,Casual Dining
+1066,Food Junction 1066,JP Nagar,Continental,4.0,2010,Yes,No,800,Quick Bites
+1067,Dragon Kitchen 1067,HSR Layout,Cafe,2.7,201,Yes,No,1000,Fine Dining
+1068,Food Junction 1068,Whitefield,Pizza,3.9,1654,No,Yes,400,Casual Dining
+1069,Dragon Kitchen 1069,Indiranagar,Chinese,2.9,2329,No,Yes,800,Quick Bites
+1070,Royal Biryani 1070,MG Road,Fast Food,4.3,754,No,No,1000,Fine Dining
+1071,Dragon Kitchen 1071,HSR Layout,Continental,4.9,2137,Yes,No,800,Casual Dining
+1072,Cafe Delight 1072,Marathahalli,Biryani,4.6,330,Yes,Yes,200,Cafe
+1073,Taste Hub 1073,BTM,South Indian,4.4,2274,No,Yes,500,Cafe
+1074,Pizza House 1074,Electronic City,Pizza,4.2,2185,Yes,No,200,Cafe
+1075,Spice Garden 1075,Marathahalli,Pizza,4.4,1005,Yes,No,300,Cafe
+1076,Food Junction 1076,Koramangala,Biryani,4.6,2109,No,Yes,500,Fine Dining
+1077,Green Bowl 1077,Indiranagar,Biryani,4.9,1389,Yes,Yes,400,Quick Bites
+1078,Pizza House 1078,HSR Layout,Continental,3.0,2334,No,Yes,400,Casual Dining
+1079,Pizza House 1079,MG Road,Desserts,2.6,29,No,No,400,Quick Bites
+1080,Urban Tadka 1080,BTM,Biryani,4.7,767,No,No,200,Casual Dining
+1081,Green Bowl 1081,Electronic City,Italian,2.7,2111,Yes,No,200,Fine Dining
+1082,Spice Garden 1082,Indiranagar,Continental,3.1,1624,No,No,400,Fine Dining
+1083,Food Junction 1083,JP Nagar,Continental,2.8,1801,No,Yes,300,Quick Bites
+1084,Green Bowl 1084,BTM,Biryani,4.7,817,Yes,Yes,400,Casual Dining
+1085,Food Junction 1085,Marathahalli,Fast Food,4.4,134,Yes,Yes,500,Quick Bites
+1086,Urban Tadka 1086,Marathahalli,Desserts,3.9,526,No,No,600,Fine Dining
+1087,Food Junction 1087,Koramangala,South Indian,4.5,521,Yes,No,600,Casual Dining
+1088,Royal Biryani 1088,BTM,Biryani,3.6,2450,Yes,No,500,Quick Bites
+1089,Cafe Delight 1089,Electronic City,South Indian,4.4,1019,Yes,Yes,300,Quick Bites
+1090,Urban Tadka 1090,HSR Layout,Italian,4.2,1762,Yes,No,800,Casual Dining
+1091,Dragon Kitchen 1091,MG Road,Chinese,3.0,2426,Yes,Yes,200,Cafe
+1092,Green Bowl 1092,BTM,Continental,5.0,603,No,Yes,600,Cafe
+1093,Urban Tadka 1093,BTM,Fast Food,3.5,1260,Yes,Yes,400,Fine Dining
+1094,Pizza House 1094,BTM,Pizza,3.6,216,No,Yes,400,Quick Bites
+1095,Cafe Delight 1095,Whitefield,Fast Food,3.1,199,Yes,Yes,200,Casual Dining
+1096,The Food Studio 1096,Jayanagar,Continental,3.7,2489,Yes,No,300,Quick Bites
+1097,Pizza House 1097,Whitefield,Biryani,3.3,401,Yes,Yes,400,Quick Bites
+1098,The Food Studio 1098,MG Road,Pizza,4.0,980,No,Yes,600,Fine Dining
+1099,Urban Tadka 1099,Koramangala,Chinese,4.1,2470,Yes,Yes,600,Cafe
+1100,Royal Biryani 1100,Electronic City,South Indian,2.7,2243,No,No,800,Fine Dining
+1101,Royal Biryani 1101,JP Nagar,Chinese,2.6,790,No,No,1000,Quick Bites
+1102,The Food Studio 1102,Electronic City,South Indian,4.8,282,No,No,600,Casual Dining
+1103,Food Junction 1103,MG Road,Continental,4.2,533,No,Yes,600,Casual Dining
+1104,Royal Biryani 1104,Marathahalli,Desserts,4.2,2108,Yes,Yes,500,Fine Dining
+1105,Dragon Kitchen 1105,Marathahalli,Fast Food,4.0,852,Yes,Yes,300,Cafe
+1106,Taste Hub 1106,BTM,Pizza,3.6,2155,No,No,1000,Cafe
+1107,Cafe Delight 1107,HSR Layout,Pizza,2.8,922,Yes,Yes,400,Casual Dining
+1108,Food Junction 1108,HSR Layout,Chinese,3.2,216,Yes,Yes,600,Casual Dining
+1109,Spice Garden 1109,Whitefield,Cafe,4.9,1334,Yes,No,800,Cafe
+1110,Green Bowl 1110,MG Road,Continental,3.3,239,Yes,No,300,Quick Bites
+1111,Food Junction 1111,HSR Layout,North Indian,3.8,2394,Yes,No,800,Quick Bites
+1112,Taste Hub 1112,JP Nagar,Italian,4.5,908,No,No,300,Fine Dining
+1113,Food Junction 1113,Electronic City,Italian,4.3,1782,No,Yes,500,Casual Dining
+1114,Pizza House 1114,Indiranagar,Desserts,3.0,726,Yes,No,800,Cafe
+1115,Cafe Delight 1115,BTM,Continental,2.9,732,No,Yes,200,Cafe
+1116,Urban Tadka 1116,Marathahalli,Italian,3.6,1653,Yes,Yes,800,Casual Dining
+1117,Taste Hub 1117,Koramangala,Fast Food,3.5,455,Yes,Yes,300,Cafe
+1118,Urban Tadka 1118,HSR Layout,Chinese,4.8,2461,Yes,Yes,1000,Casual Dining
+1119,Dragon Kitchen 1119,Whitefield,South Indian,3.0,1972,No,Yes,400,Quick Bites
+1120,Pizza House 1120,Indiranagar,Italian,2.6,1100,Yes,Yes,1000,Casual Dining
+1121,Urban Tadka 1121,JP Nagar,Continental,2.8,1706,Yes,Yes,300,Casual Dining
+1122,Royal Biryani 1122,Marathahalli,Fast Food,2.9,1179,Yes,No,800,Casual Dining
+1123,Pizza House 1123,Indiranagar,South Indian,3.1,1159,No,Yes,600,Quick Bites
+1124,Urban Tadka 1124,Whitefield,South Indian,4.7,2481,Yes,Yes,500,Quick Bites
+1125,Taste Hub 1125,Indiranagar,Fast Food,2.9,1240,No,No,200,Quick Bites
+1126,Pizza House 1126,Whitefield,Continental,4.5,317,Yes,Yes,1000,Cafe
+1127,The Food Studio 1127,Indiranagar,Fast Food,3.6,1964,Yes,Yes,600,Fine Dining
+1128,Cafe Delight 1128,Indiranagar,South Indian,3.3,527,Yes,No,400,Quick Bites
+1129,Pizza House 1129,Marathahalli,Desserts,4.2,1700,No,Yes,1000,Cafe
+1130,Green Bowl 1130,Marathahalli,Pizza,3.7,2191,No,Yes,500,Casual Dining
+1131,Taste Hub 1131,Marathahalli,Pizza,3.9,903,Yes,Yes,400,Casual Dining
+1132,Royal Biryani 1132,BTM,Biryani,3.9,552,Yes,Yes,400,Quick Bites
+1133,Food Junction 1133,HSR Layout,Desserts,2.9,2263,No,Yes,300,Cafe
+1134,Spice Garden 1134,Indiranagar,South Indian,4.9,591,No,Yes,800,Fine Dining
+1135,The Food Studio 1135,BTM,South Indian,4.2,307,No,Yes,200,Cafe
+1136,The Food Studio 1136,Indiranagar,South Indian,3.1,56,No,Yes,1000,Cafe
+1137,Pizza House 1137,Indiranagar,Pizza,4.2,1231,No,No,800,Quick Bites
+1138,Pizza House 1138,BTM,Continental,2.8,250,Yes,Yes,600,Cafe
+1139,Spice Garden 1139,Marathahalli,Fast Food,4.2,1865,No,No,800,Cafe
+1140,Green Bowl 1140,Indiranagar,Continental,4.9,2141,No,Yes,800,Cafe
+1141,Green Bowl 1141,MG Road,North Indian,3.0,757,Yes,No,500,Quick Bites
+1142,Green Bowl 1142,Marathahalli,Chinese,2.6,1526,No,Yes,400,Casual Dining
+1143,Urban Tadka 1143,Koramangala,Biryani,4.0,1379,Yes,Yes,400,Cafe
+1144,Dragon Kitchen 1144,Koramangala,South Indian,3.0,49,No,Yes,600,Cafe
+1145,Spice Garden 1145,Jayanagar,Continental,2.7,2340,Yes,No,200,Casual Dining
+1146,The Food Studio 1146,Koramangala,Continental,2.5,1465,No,No,600,Cafe
+1147,The Food Studio 1147,Marathahalli,Biryani,4.9,403,No,No,800,Casual Dining
+1148,Dragon Kitchen 1148,Indiranagar,North Indian,4.0,1570,No,Yes,400,Cafe
+1149,Food Junction 1149,Electronic City,South Indian,4.7,387,Yes,Yes,1000,Cafe
+1150,Food Junction 1150,JP Nagar,Pizza,5.0,2498,No,No,1000,Cafe
+1151,The Food Studio 1151,HSR Layout,Biryani,4.1,1769,Yes,No,300,Cafe
+1152,Taste Hub 1152,MG Road,South Indian,4.9,2327,No,Yes,1000,Casual Dining
+1153,Food Junction 1153,HSR Layout,Pizza,4.7,362,No,Yes,500,Quick Bites
+1154,Food Junction 1154,HSR Layout,Chinese,2.7,2366,No,No,200,Casual Dining
+1155,Food Junction 1155,Electronic City,Continental,5.0,1053,No,Yes,200,Fine Dining
+1156,Spice Garden 1156,Whitefield,Continental,3.5,533,No,No,600,Quick Bites
+1157,The Food Studio 1157,Koramangala,Fast Food,3.8,1081,Yes,Yes,800,Cafe
+1158,Dragon Kitchen 1158,BTM,Chinese,4.6,1195,No,Yes,600,Fine Dining
+1159,Urban Tadka 1159,Jayanagar,Fast Food,4.7,387,No,No,500,Fine Dining
+1160,Urban Tadka 1160,Koramangala,Chinese,4.3,1630,No,Yes,500,Quick Bites
+1161,Urban Tadka 1161,Whitefield,Biryani,5.0,1996,Yes,No,200,Quick Bites
+1162,Pizza House 1162,BTM,Pizza,2.9,1929,Yes,Yes,400,Casual Dining
+1163,Taste Hub 1163,Marathahalli,North Indian,4.8,1485,No,No,300,Casual Dining
+1164,Royal Biryani 1164,BTM,Fast Food,3.2,726,Yes,Yes,200,Quick Bites
+1165,Green Bowl 1165,Koramangala,Continental,4.7,1854,No,Yes,800,Quick Bites
+1166,Food Junction 1166,BTM,South Indian,4.7,1760,No,No,300,Cafe
+1167,The Food Studio 1167,Marathahalli,Desserts,3.7,663,No,No,800,Fine Dining
+1168,Spice Garden 1168,JP Nagar,Cafe,3.0,2374,Yes,No,800,Quick Bites
+1169,Spice Garden 1169,Indiranagar,Desserts,4.8,2050,No,Yes,1000,Fine Dining
+1170,Cafe Delight 1170,JP Nagar,North Indian,5.0,519,No,Yes,200,Cafe
+1171,Royal Biryani 1171,Marathahalli,Pizza,4.4,2466,No,Yes,400,Cafe
+1172,Royal Biryani 1172,MG Road,North Indian,3.4,1495,Yes,No,400,Casual Dining
+1173,Pizza House 1173,Electronic City,Fast Food,3.5,1447,No,No,200,Cafe
+1174,Pizza House 1174,Marathahalli,Biryani,2.9,2441,Yes,No,500,Quick Bites
+1175,Green Bowl 1175,HSR Layout,Cafe,4.8,411,Yes,Yes,200,Casual Dining
+1176,Taste Hub 1176,Marathahalli,South Indian,3.7,2236,Yes,No,600,Casual Dining
+1177,Cafe Delight 1177,Marathahalli,Italian,3.1,1867,No,Yes,300,Fine Dining
+1178,Urban Tadka 1178,Whitefield,Desserts,3.5,1626,Yes,No,1000,Cafe
+1179,Dragon Kitchen 1179,HSR Layout,Continental,4.7,1088,No,No,800,Cafe
+1180,Spice Garden 1180,Marathahalli,North Indian,2.5,633,No,No,400,Cafe
+1181,Taste Hub 1181,Marathahalli,Italian,3.9,1608,Yes,No,1000,Casual Dining
+1182,Taste Hub 1182,Marathahalli,Chinese,4.8,1604,Yes,No,400,Cafe
+1183,Green Bowl 1183,Jayanagar,South Indian,4.3,522,Yes,No,1000,Quick Bites
+1184,Dragon Kitchen 1184,Indiranagar,Biryani,3.0,387,Yes,No,200,Cafe
+1185,Spice Garden 1185,MG Road,Pizza,4.8,327,No,Yes,800,Cafe
+1186,Pizza House 1186,Whitefield,Chinese,3.1,913,No,Yes,600,Cafe
+1187,Green Bowl 1187,HSR Layout,North Indian,3.2,593,Yes,Yes,200,Fine Dining
+1188,Taste Hub 1188,Koramangala,South Indian,2.9,1078,Yes,Yes,200,Fine Dining
+1189,The Food Studio 1189,Jayanagar,Fast Food,2.8,94,No,Yes,500,Casual Dining
+1190,Royal Biryani 1190,Marathahalli,Fast Food,4.7,1851,Yes,Yes,400,Casual Dining
+1191,Food Junction 1191,MG Road,Cafe,4.6,485,No,No,500,Casual Dining
+1192,Food Junction 1192,JP Nagar,Continental,4.8,794,Yes,Yes,600,Cafe
+1193,Royal Biryani 1193,Whitefield,South Indian,4.7,125,No,Yes,300,Casual Dining
+1194,Food Junction 1194,HSR Layout,Continental,3.7,381,No,No,500,Fine Dining
+1195,Green Bowl 1195,JP Nagar,Fast Food,4.8,1029,Yes,Yes,800,Quick Bites
+1196,Green Bowl 1196,Koramangala,Cafe,4.5,2411,No,Yes,1000,Cafe
+1197,Pizza House 1197,Marathahalli,Desserts,3.6,1117,No,Yes,600,Fine Dining
+1198,Green Bowl 1198,Jayanagar,Cafe,3.4,268,No,Yes,200,Quick Bites
+1199,Taste Hub 1199,Marathahalli,Continental,4.0,2177,No,No,200,Casual Dining
+1200,Food Junction 1200,Whitefield,Fast Food,4.5,1470,Yes,Yes,300,Quick Bites

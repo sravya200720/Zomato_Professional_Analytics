@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zomato Restaurant Analytics</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Arial,sans-serif;background:#f6f5f7;color:#14132b;overflow-x:hidden}
+#app{width:1672px;min-height:941px;display:flex;transform-origin:top left}
+aside{width:240px;background:linear-gradient(#a5132a,#6d0a1b);color:#fff;padding:36px 24px;display:flex;flex-direction:column}
+.brand{text-align:center;border-bottom:1px solid #ffffff44;padding-bottom:26px}
+.brand i{font-size:40px;font-style:normal;display:block}
+.brand b{font-size:36px;font-style:italic;display:block}
+aside h3{margin:28px 0 8px;font-size:18px}
+aside label{display:block;margin:22px 4px 10px;font-weight:600}
+select,button{font:inherit;width:100%;border:0;border-radius:10px;padding:9px 12px;background:#fff}
+button{margin-top:30px;background:#c4182f;color:#fff;font-weight:700;border-radius:24px;cursor:pointer}
+.tag{margin-top:auto;text-align:center;font:italic 30px "Segoe Script",cursive;transform:rotate(-6deg)}
+main{flex:1;padding:0 24px 16px 32px;display:flex;flex-direction:column;gap:14px;min-width:0}
+header{height:159px;display:flex;justify-content:space-between;align-items:center}
+h1{font-size:54px}
+h1 span{color:#c4182f}
+header p{font-size:24px}
+header p:after{content:"";display:block;width:84px;height:4px;background:#c4182f;margin-top:14px}
+.food{font-size:96px}
+.food img{height:159px}
+.row{display:grid;gap:16px;grid-template-columns:1.02fr 1fr}
+.kpis{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid #e8e6eb;border-radius:12px;box-shadow:0 3px 12px #14132b0f;overflow:hidden}
+.kpi{height:128px;position:relative;display:flex;gap:28px;padding:18px 20px}
+.icon{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;font-size:32px;color:#fff;background:var(--c)}
+.kpi span{font-weight:600;font-size:19px}
+.kpi strong{display:block;font-size:35px}
+.kpi em{color:#14854f;font-style:normal;font-weight:700;margin-left:auto;align-self:center}
+.kpi svg{position:absolute;left:20px;bottom:4px;width:calc(100% - 40px);height:36px}
+h2{background:linear-gradient(90deg,#86101f,#b3162c);color:#fff;font-size:18px;padding:7px 18px;display:flex;justify-content:space-between}
+.card>svg{display:block;width:100%}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:3.5px 16px;border:1px solid #e8e6eb;text-align:left}
+th{background:#f4f2f5}
+text{font-size:14px;fill:#14132b}
+</style>
+</head>
+<body>
+<div id="app">
+<aside>
+  <div class="brand"><i>🛎️</i><b>zomato</b>Restaurant Analytics</div>
+  <h3>▼ Dashboard Filters</h3>
+  <label>📍 Select Location</label><select id="loc"></select>
+  <label>🍴 Select Cuisine</label><select id="cui"></select>
+  <label>🛒 Online Order</label><select id="onl"><option>All</option><option>Yes</option><option>No</option></select>
+  <button id="reset">⟳ Reset Filters</button>
+  <div class="tag">Good Food<br>Good Mood</div>
+</aside>
+<main>
+  <header>
+    <div><h1><span>Zomato</span> Restaurant Analytics</h1><p>Explore restaurant trends, ratings and business insights</p></div>
+    <div class="food"><img src="food.png" alt="Biryani" onerror="this.outerHTML='🍛🥘'"></div>
+  </header>
+  <section class="row kpis" id="kpis"></section>
+  <section class="row">
+    <div class="card"><h2>📊 Restaurant Distribution by Location <small>📍 Top 10</small></h2><svg id="bars" viewBox="0 0 690 238"></svg></div>
+    <div class="card"><h2>◔ Cuisine Popularity</h2><svg id="donut" viewBox="0 0 674 238"></svg></div>
+  </section>
+  <section class="row">
+    <div class="card"><h2>★ Customer Rating Distribution</h2><svg id="rating" viewBox="0 0 690 132"></svg></div>
+    <div class="card"><h2>🛒 Online Order Availability</h2><svg id="online" viewBox="0 0 674 132"></svg></div>
+  </section>
+  <section class="card"><h2>🏆 Top 10 Restaurants by Votes <small id="all" style="cursor:pointer">View All →</small></h2><table id="tbl"></table></section>
+</main>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const L10=["Koramangala","Indiranagar","BTM","HSR Layout","Whitefield","Jayanagar","Marathahalli","MG Road","JP Nagar","Electronic City"];
+const G=["North Indian","Chinese","South Indian","Italian","Others"];
+const COL=["#b3162c","#e8a020","#2f9e6e","#2b78c5","#8b63c7"];
+
+// ---------- Sample data (1200 restaurants) ----------
+let seed=7;
+const rand=()=>(seed=(seed*16807)%2147483647)/2147483647;
+function column(names,counts){
+  const a=names.flatMap((n,i)=>Array(counts[i]).fill(n));
+  for(let i=a.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
+  return a;
+}
+const loc=column(L10,[179,159,148,138,126,114,102,89,77,65]);
+const cui=column(G,[421,294,217,124,141]);
+const onl=column(["Yes","No"],[751,446]);
+const bin=x=>Math.min(Math.floor((x-25)/5),4);
+const rat=column([0,1,2,3,4],[106,275,424,289,103]).map((b,i)=>25+5*b+i%5);
+let need=44859-rat.reduce((a,x)=>a+x,0);
+rat.forEach((x,i)=>{if(need>0&&bin(x+1)===bin(x)){rat[i]++;need--;}});
+const votes=[];
+for(let i=0;i<598;i++){const d=Math.floor(rand()*218);votes.push(238+d,238-d);}
+votes.push(238);
+for(let i=0;i<664;i++)votes[i]++;
+
+// name, location, cuisine, group, rating, votes, online
+const DATA=[
+ ["Royal Biryani House 1","Koramangala","Biryani","Others",4.8,2480,"Yes"],
+ ["Spice Garden 2","BTM","North Indian","North Indian",4.7,2320,"Yes"],
+ ["Food Junction 3","Indiranagar","Chinese","Chinese",4.6,2150,"No"]
+];
+const A=["Spice","Curry","Tandoor","Masala","Royal","Green","Urban","Golden"];
+const B=["Kitchen","House","Garden","Corner","Junction","Table"];
+for(let i=0;i<1197;i++)
+  DATA.push([`${A[i%8]} ${B[i%6]} ${i+4}`,loc[i],cui[i],cui[i],rat[i]/10,votes[i],onl[i]]);
+
+// ---------- Dashboard ----------
+$("loc").innerHTML="<option>All Locations</option>"+L10.map(l=>`<option>${l}</option>`).join("");
+$("cui").innerHTML="<option>All Cuisines</option>"+G.map(c=>`<option>${c}</option>`).join("");
+const num=n=>n.toLocaleString("en-US");
+let showAll=false;
+
+function draw(){
+  const L=$("loc").value,C=$("cui").value,O=$("onl").value;
+  const D=DATA.filter(r=>(L==="All Locations"||r[1]===L)&&(C==="All Cuisines"||r[3]===C)&&(O==="All"||r[6]===O));
+  const count=fn=>D.filter(fn).length,n=D.length;
+  const avg=n?(D.reduce((a,r)=>a+r[4],0)/n).toFixed(2):"0";
+  const yes=count(r=>r[6]==="Yes");
+
+  $("kpis").innerHTML=[
+    ["🏪","#c4182f","Total Restaurants",num(n),"↑ +5%"],
+    ["★","#e8a020","Average Rating",avg+" / 5","↑ +0.1"],
+    ["👥","#5b46b8","Total Votes",num(D.reduce((a,r)=>a+r[5],0)),"↑ +12%"],
+    ["🍴","#1f9466","Online Order %",(n?(yes*100/n).toFixed(1):0)+"%","↑ +3%"]
+  ].map(([i,c,t,v,d])=>`<div class="card kpi" style="--c:${c}"><div class="icon">${i}</div><div><span>${t}</span><strong>${v}</strong></div><em>${d}</em>
+  <svg viewBox="0 0 300 36" preserveAspectRatio="none"><path d="M0 30Q30 22 60 27T120 22T180 20T245 6T265 14L300 4" fill="none" stroke="${c}" stroke-width="2"/></svg></div>`).join("");
+
+  $("bars").innerHTML=[0,50,100,150,200].map(v=>`<path d="M${140+v*2.25} 8V212" stroke="#e8e6eb"/><text x="${140+v*2.25}" y="230" text-anchor="middle">${v}</text>`).join("")+
+  L10.map((name,i)=>{const v=count(r=>r[1]===name),y=10+i*20;
+    return `<text x="128" y="${y+12}" text-anchor="end">${name}</text><rect x="140" y="${y}" width="${v*2.25}" height="15" fill="#c4182f"/><text x="${150+v*2.25}" y="${y+12}">${v}</text>`}).join("");
+
+  const pct=G.map(g=>n?+(count(r=>r[3]===g)*100/n).toFixed(1):0);
+  const s=Math.max(0,G.indexOf(C));
+  let off=0;
+  $("donut").innerHTML=G.map((g,i)=>{
+    const y=55+i*33;
+    const part=`<circle cx="232" cy="119" r="76" fill="none" stroke="${COL[i]}" stroke-width="38" pathLength="100" stroke-dasharray="${pct[i]} ${100-pct[i]}" stroke-dashoffset="${-off}" transform="rotate(-90 232 119)"/><circle cx="398" cy="${y}" r="7" fill="${COL[i]}"/><text x="414" y="${y+5}">${g}</text><text x="540" y="${y+5}">${pct[i]}%</text>`;
+    off+=pct[i];return part}).join("")+
+  `<text x="232" y="118" text-anchor="middle" style="font-size:25px;font-weight:700">${pct[s]}%</text><text x="232" y="138" text-anchor="middle">${G[s]}</text>`;
+
+  const rv=[0,1,2,3,4].map(k=>count(r=>bin(Math.round(r[4]*10))===k));
+  const m=Math.max(300,Math.ceil(Math.max(...rv)/150)*150);
+  const px=i=>75+i*140,py=v=>108-v*90/m;
+  const line="M"+rv.map((v,i)=>`${px(i)} ${py(v)}`).join("L");
+  $("rating").innerHTML=[0,m/3,m*2/3,m].map(v=>`<path d="M55 ${py(v)}H660" stroke="#e8e6eb"/><text x="45" y="${py(v)+5}" text-anchor="end">${v}</text>`).join("")+
+  `<path d="${line}L635 108L75 108Z" fill="#c4182f22"/><path d="${line}" fill="none" stroke="#c4182f" stroke-width="3"/>`+
+  rv.map((v,i)=>`<circle cx="${px(i)}" cy="${py(v)}" r="5" fill="#c4182f"/><text x="${px(i)}" y="127" text-anchor="middle">${["2.5–3.0","3.0–3.5","3.5–4.0","4.0–4.5","4.5–5.0"][i]}</text>`).join("");
+
+  $("online").innerHTML=[0,200,400,600,800].map(v=>`<path d="M60 ${108-v*.11}H645" stroke="#e8e6eb"/><text x="50" y="${112-v*.11}" text-anchor="end">${v}</text>`).join("")+
+  [["Yes",yes,"#c4182f",115],["No",n-yes,"#ee8a95",410]].map(([t,v,c,x])=>`<rect x="${x}" y="${108-v*.11}" width="180" height="${v*.11}" fill="${c}"/><text x="${x+90}" y="${102-v*.11}" text-anchor="middle">${v}</text><text x="${x+90}" y="126" text-anchor="middle">${t}</text>`).join("");
+
+  const rows=[...D].sort((a,b)=>b[5]-a[5]).slice(0,showAll?10:3);
+  $("tbl").innerHTML="<tr><th>#</th><th>Restaurant Name</th><th>Location</th><th>Cuisine</th><th>Rating</th><th>Votes</th><th>Online Order</th></tr>"+
+  rows.map((r,i)=>`<tr><td>${i+1}</td><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[4]}</td><td>${num(r[5])}</td><td>${r[6]}</td></tr>`).join("");
+}
+function fit(){const s=document.documentElement.clientWidth/1672;$("app").style.transform=`scale(${s})`;document.body.style.height=$("app").offsetHeight*s+"px";}
+["loc","cui","onl"].forEach(id=>$(id).onchange=()=>{draw();fit();});
+$("reset").onclick=()=>{["loc","cui","onl"].forEach(id=>$(id).selectedIndex=0);draw();fit();};
+$("all").onclick=()=>{showAll=!showAll;$("all").textContent=showAll?"Show Less":"View All →";draw();fit();};
+onresize=fit;draw();fit();
+</script>
+</body>
+</html>
+                                            
